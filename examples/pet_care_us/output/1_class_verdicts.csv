@@ -1,0 +1,7 @@
+﻿class,verdict,rules,reason
+Dog shampoo,kept,,
+Cat shampoo,kept,,
+Dog slow feeder,kept,,
+Cat slow feeder,kept,,
+宠物药品,C,S1,药品和处方产品监管门槛高
+电动喂食器,C,S2,带电产品涉及电子认证和售后

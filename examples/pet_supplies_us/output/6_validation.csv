@@ -1,0 +1,6 @@
+﻿candidate,weighted,rank_weighted,topsis,rank_topsis,boot_median,boot_p05,boot_p95,p_rank1,p_veto
+cat_collars,4.25,1,0.734,1,4.05,3.5,4.45,0.767,0.011
+dog_collars,3.95,2,0.615,3,3.75,3.25,4.2,0.137,0.426
+cat_feeding,3.85,3,0.643,2,3.65,3.25,4.0,0.096,0.09
+dog_feeding（否决：competition）,,,,,2.6,2.4,3.05,0.0,0.973
+dog_grooming（否决：logistics）,,,,,,,,0.0,1.0

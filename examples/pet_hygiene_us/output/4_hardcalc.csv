@@ -1,0 +1,5 @@
+﻿subcat,n_raw,n,median_price,entry_price,procurement_cost,fba_fee,overhead_pct,net_margin,capacity_total_units,capacity_at_share,capacity_ok,margin_ok,gray_zone,rev_p25,rev_p75,verdict
+Dog poop bags,20,20,13.36,19.41,4.85,4.5,0.38,0.1382,143500,28700,True,True,True,14325.4,98128.1,PASS
+Pee pads,20,20,25.43,29.16,7.29,5.5,0.38,0.1814,164400,32880,True,True,False,25356.8,213602.8,PASS
+Pet wipes,20,20,20.34,23.23,5.81,4.5,0.38,0.1763,39900,7980,True,True,False,11422.6,48528.5,PASS
+Stain and odor remover,20,20,21.05,25.77,6.44,5.5,0.38,0.1566,104900,20980,True,True,False,15218.1,155869.4,PASS

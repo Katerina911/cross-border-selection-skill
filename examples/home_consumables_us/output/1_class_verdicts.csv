@@ -1,0 +1,7 @@
+﻿class,verdict,rules,reason
+washing machine cleaner tablets,kept,,
+disposable face towels,kept,,
+带电清洁设备,C,S2,涉及电气安全和电子认证
+大件清洁工具,C,S3,体积和头程成本过高
+气雾喷剂,C,S1,运输和化学品合规门槛较高
+强季节性礼品套装,C,S6,销售集中在短期节点

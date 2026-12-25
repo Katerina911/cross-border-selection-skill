@@ -1,0 +1,4 @@
+﻿subcat,score_demand,score_competition,score_margin,score_differentiation,score_logistics,score_supply,basis_n_raw,basis_n_clean,basis_med_sold,basis_med_rev,basis_top_brand,basis_brand_share,basis_rev_score,basis_share_score,basis_diff_metric,basis_diff_value,basis_diff_txt,weighted,veto
+Cat shampoo,5,4,2,4,3,4,20,20,550.0,972.0,earthbath,0.25,4,5,price_cv,0.394,价格变异系数 CV 0.39（代表池 n=20）,3.55,
+Dog shampoo,5,2,3,4,3,4,20,20,1000.0,4553.0,earthbath,0.25,2,5,price_cv,0.418,价格变异系数 CV 0.42（代表池 n=20）,3.3,
+Dog slow feeder,5,4,3,5,4,4,20,20,800.0,1676.0,le,0.15,4,5,price_cv,0.482,价格变异系数 CV 0.48（代表池 n=20）,4.1,

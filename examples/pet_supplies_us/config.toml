@@ -1,0 +1,232 @@
+# ============================================================================
+# 校准案例：亚马逊美国站 · 宠物用品（猫狗 × 项圈/喂食/美容/玩具）
+# 本配置 = 项目答辩终评口径的完整参数化：每个阈值都能在答辩材料中找到出处
+# 数据池：第一轮核实池 60 条（官网逐条核对后），终评曾在此基础上分层补采至 89→66
+# ============================================================================
+
+[meta]
+platform = "amazon_us"
+category_tree = "pet_supplies"
+persona = "国内跨境电商个人小卖家：无自有品牌与研发、1688 代工货源、预算有限、目标月销 100 件"
+data_source = "授权数据服务商（极鲸云）BSR 榜单导出 + 亚马逊官网人工逐条核对（美区地址 10001 取 USD 价）"
+run_date = "2026-12-05"
+
+[io]
+input_csv = "input_pool.csv"
+
+# ---------------------------------------------------------------- 第 1 层 类目判定
+[filter]
+brand_stopwords = ["cat", "dog", "pet", "puppy", "kitten", "the", "new", "pack"]
+
+[filter.verdicts]
+# A 档 8 个类目进入数据挖掘（4 个细分类目 × 猫狗两侧）；判定留痕取自项目《类目初筛分级表》
+kept = ["cat_collars", "cat_feeding", "cat_grooming", "cat_toys",
+        "dog_collars", "dog_feeding", "dog_grooming", "dog_toys"]
+
+[[filter.verdicts.excluded]]
+name = "狗粮"
+grade = "C"
+rules = "S1"
+reason = "需 FDA 注册并符合 AAFCO 标准，个人小卖家过不去"
+[[filter.verdicts.excluded]]
+name = "狗零食"
+grade = "C"
+rules = "S1"
+reason = "同狗粮，食品类强认证"
+[[filter.verdicts.excluded]]
+name = "狗服装与配饰"
+grade = "B"
+rules = "D9"
+reason = "尺码乱、行业退货率偏高，待补数据二次判定"
+[[filter.verdicts.excluded]]
+name = "狗床与家具"
+grade = "C"
+rules = "S3+S4"
+reason = "大件耐用品，运费吃掉毛利且无复购"
+[[filter.verdicts.excluded]]
+name = "狗摄像头与监控"
+grade = "C"
+rules = "S2"
+reason = "带电电子产品，FCC/UL 认证+电池运输受限"
+[[filter.verdicts.excluded]]
+name = "狗外出包与旅行用品"
+grade = "C"
+rules = "S3+S4"
+reason = "大件耐用品"
+[[filter.verdicts.excluded]]
+name = "狗笼子、狗屋与围栏"
+grade = "C"
+rules = "S3+S4"
+reason = "大件耐用品"
+[[filter.verdicts.excluded]]
+name = "狗门、护栏与坡道"
+grade = "C"
+rules = "S3+S4"
+reason = "安装类大件耐用品"
+[[filter.verdicts.excluded]]
+name = "狗除跳蚤与蜱虫用品"
+grade = "C"
+rules = "S1"
+reason = "EPA 监管农药类"
+[[filter.verdicts.excluded]]
+name = "狗健康用品"
+grade = "C"
+rules = "S1"
+reason = "药物/补充剂强合规"
+[[filter.verdicts.excluded]]
+name = "狗如厕训练用品"
+grade = "B"
+rules = "D9"
+reason = "尿垫体积重量待核实；喷剂命中 S1"
+[[filter.verdicts.excluded]]
+name = "狗纪念与殡葬"
+grade = "C"
+rules = "S6"
+reason = "低频窄市场"
+[[filter.verdicts.excluded]]
+name = "狗礼盒套装"
+grade = "C"
+rules = "S6"
+reason = "节日礼盒季节性过强"
+[[filter.verdicts.excluded]]
+name = "狗训练与行为辅助用品"
+grade = "B"
+rules = "D8"
+reason = "响片类可保留；喷雾类疑似化学品需拆形态"
+[[filter.verdicts.excluded]]
+name = "猫宠物服装"
+grade = "B"
+rules = "D9"
+reason = "退货率风险待补数据"
+[[filter.verdicts.excluded]]
+name = "猫砂与如厕训练"
+grade = "B"
+rules = "S3+D9"
+reason = "猫砂超重命中 S3；尿垫配件待核实"
+[[filter.verdicts.excluded]]
+name = "猫训练驱避用品"
+grade = "C"
+rules = "S1"
+reason = "驱避喷雾属化学品（暂定）；纯物理用品可复议（决策点 D8）"
+[[filter.verdicts.excluded]]
+name = "猫床与家具"
+grade = "C"
+rules = "S3+S4"
+reason = "猫爬架大件耐用品"
+[[filter.verdicts.excluded]]
+name = "猫摄像头与监控"
+grade = "C"
+rules = "S2"
+reason = "带电电子产品"
+[[filter.verdicts.excluded]]
+name = "猫外出包与推车"
+grade = "C"
+rules = "S3+S4"
+reason = "大件耐用品"
+[[filter.verdicts.excluded]]
+name = "猫门、台阶、防护网与围栏"
+grade = "C"
+rules = "S3+S4"
+reason = "安装类大件耐用品"
+[[filter.verdicts.excluded]]
+name = "猫除跳蚤与蜱虫用品"
+grade = "C"
+rules = "S1"
+reason = "EPA 监管农药类"
+[[filter.verdicts.excluded]]
+name = "猫粮"
+grade = "C"
+rules = "S1"
+reason = "需 FDA 注册并符合 AAFCO 标准"
+[[filter.verdicts.excluded]]
+name = "猫零食/猫条"
+grade = "C"
+rules = "S1"
+reason = "同猫粮"
+[[filter.verdicts.excluded]]
+name = "猫健康用品"
+grade = "C"
+rules = "S1"
+reason = "药物/补充剂强合规"
+[[filter.verdicts.excluded]]
+name = "猫礼盒套装"
+grade = "C"
+rules = "S6"
+reason = "季节性过强"
+[[filter.verdicts.excluded]]
+name = "猫纪念与殡葬"
+grade = "C"
+rules = "S6"
+reason = "低频、市场窄"
+
+# ---------------------------------------------------------------- 第 4 层 清洗
+[cleaning]
+electronic_keywords = ["automatic", "usb", "rechargeable", "electric", "led", "fountain", "water pump", "timed auto", "steam"]
+oversize_keywords = ["pool", "tub", "bathtub", "kiddie", "79 inch"]
+dedup = "median_price"                 # 与项目原版一致：同款保留代表款（价格中位代表）
+dedup_title_normalize = true
+
+# ---------------------------------------------------------------- 第 5 层 三项硬算
+[hardcalc]
+target_month_sales = 100
+capacity_share = 0.20
+entry_price_quantile = 0.75
+default_cost_ratio = 0.25
+procurement_cost = { cat_collars = 1.10 }   # 1688 源头厂实价（9 个报价点，项圈单品 ¥2~4.5，保守按套装 ¥8 ÷ 7.2 汇率）
+overhead = { first_freight = 0.08, commission = 0.15, ads = 0.12, returns = 0.03 }
+fba_tiers = [
+    { max_price = 12.0, fee = 3.5 },
+    { max_price = 25.0, fee = 4.5 },
+    { max_price = 40.0, fee = 5.5 },
+    { max_price = 9999.0, fee = 7.0 },
+]
+margin_hard_floor = 0.10
+margin_warning_line = 0.15
+
+# ---------------------------------------------------------------- 第 6 层 六维评分
+[scorecard]
+weights = { demand = 0.15, competition = 0.25, margin = 0.25, differentiation = 0.20, logistics = 0.10, supply = 0.05 }
+demand_bands = [
+    { min = 200, score = 5 }, { min = 100, score = 4 },
+    { min = 50, score = 3 }, { min = 20, score = 2 },
+]
+competition_review_bands = [
+    { max = 500, score = 5 }, { max = 1500, score = 4 },
+    { max = 3000, score = 3 }, { max = 8000, score = 2 },
+]
+competition_share_bands = [
+    { max = 0.30, score = 5 }, { max = 0.50, score = 4 },
+    { max = 0.70, score = 3 }, { max = 0.85, score = 2 },
+]
+competition_aggregation = "min"
+margin_bands = [
+    { min = 0.25, score = 5 }, { min = 0.20, score = 4 },
+    { min = 0.15, score = 3 }, { min = 0.10, score = 2 },
+]
+differentiation_metric = "price_cv"
+diff_cv_bands = [
+    { min = 0.45, score = 5 }, { min = 0.30, score = 4 }, { min = 0.15, score = 3 },
+]
+diff_niche_bands = [
+    { min = 0.40, score = 5 }, { min = 0.30, score = 4 },
+    { min = 0.20, score = 3 }, { min = 0.10, score = 2 },
+]
+niche_rating_floor = 4.3
+veto_floor = 2
+manual_scores.logistics = { cat_collars = 5, cat_feeding = 3, cat_grooming = 3, cat_toys = 4, dog_collars = 5, dog_feeding = 3, dog_grooming = 1, dog_toys = 4 }
+manual_scores.supply = { cat_collars = 5, cat_feeding = 2, cat_grooming = 3, cat_toys = 4, dog_collars = 5, dog_feeding = 2, dog_grooming = 2, dog_toys = 4 }
+manual_basis.logistics = "体积重量+认证门槛人工评级（对齐 S3/S4 核对结果）：小件无认证=5；中件不锈钢=3；大件泳池=1"
+manual_basis.supply = "代工成熟度+小批量可行性（对齐 S6，1688 核价时同步判定）：纺织项圈/ID标签=5；塑料玩具=4；不锈钢碗=3；带电/工艺复杂=2"
+
+# ---------------------------------------------------------------- 第 7 层 三重验证
+[validation]
+perturb_trials = 2000
+perturb_jitter = 0.5
+perturb_seed = 7
+bootstrap_trials = 2000
+bootstrap_seed = 42
+stability_alarm = 0.20
+
+[report]
+title = "选品挖掘标准化报告 · 亚马逊美国站宠物用品（校准案例）"
+out_dir = "output"

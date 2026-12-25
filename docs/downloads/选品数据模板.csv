@@ -1,0 +1,4 @@
+category,asin,title,price_usd,month_sold_est,review_num,month_sales_est_usd,rating,listed_date,leaf_name,logistics_score,supply_score,purchase_cost_usd
+示例类目A,B0XXXXXXXX,示例商品A,9.99,150,320,1498.5,4.3,2024-03-15,示例叶子类目,4,5,1.50
+示例类目A,B0YYYYYYYY,示例商品A的另一种规格,14.99,80,1560,1199.2,4.5,2024-03-15,示例叶子类目,4,5,2.20
+示例类目B,B0ZZZZZZZZ,示例商品B,24.99,40,890,999.6,4.2,2025-01-20,示例叶子类目,3,4,4.00

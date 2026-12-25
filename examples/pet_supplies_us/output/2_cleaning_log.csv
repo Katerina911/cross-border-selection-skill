@@ -1,0 +1,23 @@
+﻿species,subcat,sku,title,price,rating,reviews,month_sold_est,month_sales_est_usd,on_sale_time,rank,rule,detail
+cat,feeding,B0DQV146SX,"Cat Water Fountain Stainless Steel, 120 oz/3.5 L Pet Water Fountain for Cats Indoor, Autom",25.99,4.5,131,50,1049.5,2024-12-18,1367,R1 电子款,标题命中关键词“fountain”（对应 S2 带电/电子件）
+cat,feeding,B0DHVHHZLY,"Automatic Cat Feeder - 4L Timed Auto Pet Feeder for Cat and Dog with Dry Food Dispenser, 1",37.99,4.3,5577,100,3341.0,2023-05-04,6,R1 电子款,标题命中关键词“automatic”（对应 S2 带电/电子件）
+cat,feeding,B0DDKKRCF4,"Bobo&Dragon Cat Water Fountain Stainless Steel, 124oz/3.5L Cat Drinking Fountain, Automati",48.98,4.1,64,50,2449.0,2024-08-19,601,R1 电子款,标题命中关键词“fountain”（对应 S2 带电/电子件）
+cat,feeding,B09LV34LMZ,Homerunpet water pump filter,7.99,4.7,723,100,999.0,2021-11-15,421,R1 电子款,标题命中关键词“water pump”（对应 S2 带电/电子件）
+cat,grooming,B0CXNT5N58,"Cat Steam Brush, 3 in 1 Cat Steamy Brush, Silicone Massage Grooming Comb, Pet Hair Cleanin",7.99,3.8,113,100,699.0,2023-05-26,15,R1 电子款,标题命中关键词“steam”（对应 S2 带电/电子件）
+cat,toys,B0D14L536P,"Gigwi Flappy Squeaky Bird Cat Toys 2 Pack, USB-Charged Catnip Toy for Cats",13.49,4.2,696,50,404.5,2024-04-08,612,R1 电子款,标题命中关键词“usb”（对应 S2 带电/电子件）
+dog,collars,B0D6FZ1RFW,"LED Dog Collar, Light Up Dog Collar USB-C Rechargeable Waterproof",9.99,4.2,69,100,799.0,2024-06-07,0,R1 电子款,标题命中关键词“usb”（对应 S2 带电/电子件）
+dog,feeding,B0BZCRS43Q,"Pet Water Fountain Mat, 24 x 16 Food Grade Silicone Waterproof Mat with Raised Edge, Non",21.99,4.2,242,100,1400.0,2023-03-23,173,R1 电子款,标题命中关键词“fountain”（对应 S2 带电/电子件）
+dog,grooming,B0DHK78CVL,Jecoo Dog Pool for Large Dogs Kiddie Pool Hard Plastic Foldable Dog Bathing Tub Portable O,39.99,4.4,4018,200,14998.0,2021-01-16,4,R2 大件,标题命中关键词“pool”（对应 S3 物流成本过高）
+dog,grooming,B08T5ZMXMB,Jecoo Dog Pool for Large Dogs Kiddie Pool Hard Plastic Foldable Dog Bathing Tub Portable O,39.99,4.4,4018,300,10197.0,2021-01-16,4,R2 大件,标题命中关键词“pool”（对应 S3 物流成本过高）
+dog,grooming,B0DQTYBRK5,"EPN Foldable Dog Pool with Sprinkler, Large Non-Slip PVC Pet Bath, 79 Inch",31.99,4.4,368,300,19947.0,2025-03-11,0,R2 大件,标题命中关键词“pool”（对应 S3 物流成本过高）
+cat,collars,B07ZWLWJPY,Stainless Steel Cat ID Tags - Engraved Personalized Cat Tags Includes up to 4 Lines of Tex,9.95,4.8,10177,100,945.0,2019-11-01,5,R3 变体去重,与代表款 B07ZW9F7XD 同款（保留口径：median_price）
+dog,collars,B0DMVV8X7V,"Hands Free Dual Dog Leash, Small (Blue)",30.95,4.4,19363,50,1497.5,2020-11-14,3,R3 变体去重,与代表款 B0DMVTXBRR 同款（保留口径：median_price）
+dog,collars,B0DFYK1YVY,"Plutus Pet No Pull Dog Harness, Adjustable Nylon Harness with Soft Padding",16.99,4.2,1444,50,849.5,2024-10-31,79,R3 变体去重,与代表款 B0DFYKRFTH 同款（保留口径：median_price）
+dog,collars,B0DFYLZPWW,"Plutus Pet No Pull Dog Harness, Adjustable Nylon Harness with Soft Padding",17.99,4.2,1444,50,899.5,2024-10-31,79,R3 变体去重,与代表款 B0DFYKRFTH 同款（保留口径：median_price）
+dog,collars,B0DFYK766T,"Plutus Pet No Pull Dog Harness, Adjustable Nylon Harness with Soft Padding",18.99,4.2,1444,50,949.5,2024-10-31,79,R3 变体去重,与代表款 B0DFYKRFTH 同款（保留口径：median_price）
+dog,feeding,B0B7KL7NKZ,"Coldest Dog Bowl, Insulated Stainless Steel Bowl (Mars Red Glitter, 21 oz)",19.99,4.5,8490,50,1149.5,2021-11-23,2,R3 变体去重,与代表款 B0B3WYST33 同款（保留口径：median_price）
+dog,feeding,B0B7ZN3FB8,"Coldest Dog Bowl, Insulated Stainless Steel Bowl (Mars Red Glitter, 21 oz)",19.99,4.5,8490,50,1249.5,2021-11-23,2,R3 变体去重,与代表款 B0B3WYST33 同款（保留口径：median_price）
+dog,feeding,B0B7KFL19G,"Coldest Dog Bowl, Insulated Stainless Steel Bowl (Mars Red Glitter, 21 oz)",19.99,4.5,8490,50,999.5,2021-11-23,2,R3 变体去重,与代表款 B0B3WYST33 同款（保留口径：median_price）
+dog,feeding,B093JHG6PX,"Coldest Dog Bowl, Insulated Stainless Steel Bowl (Solar Yellow, 42 oz)",29.99,4.5,8490,50,1699.5,2021-11-23,2,R3 变体去重,与代表款 B0B3WYST33 同款（保留口径：median_price）
+dog,feeding,B0B3WYN9GW,"Coldest Dog Bowl - Anti Rust Metal, Non Slip, 3 Layers Insulated Stainless Steel Dog Bowls",67.99,4.5,8490,50,3399.5,2021-11-23,2,R3 变体去重,与代表款 B093K4ZZTS 同款（保留口径：median_price）
+dog,feeding,B0B7KJ971T,"Coldest Dog Bowl - Anti Rust Metal, Non Slip, 3 Layers Insulated Stainless Steel Dog Bowls",19.99,4.5,8490,100,1999.0,2021-11-23,2,R3 变体去重,与代表款 B093K4ZZTS 同款（保留口径：median_price）

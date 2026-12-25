@@ -1,0 +1,6 @@
+﻿subcat,score_demand,score_competition,score_margin,score_differentiation,score_logistics,score_supply,basis_n_raw,basis_n_clean,basis_med_sold,basis_med_rev,basis_top_brand,basis_brand_share,basis_rev_score,basis_share_score,basis_diff_metric,basis_diff_value,basis_diff_txt,weighted,veto
+cat_collars,3,4,5,4,5,5,15,14,50.0,1350.0,stainless,0.13,4,5,price_cv,0.395,价格变异系数 CV 0.40（代表池 n=14）,4.25,
+cat_feeding,3,5,3,5,3,2,8,4,75.0,263.0,gorilla,0.12,5,5,price_cv,0.482,价格变异系数 CV 0.48（代表池 n=4）,3.85,
+dog_collars,3,4,3,5,5,5,10,5,50.0,1444.0,plutus,0.4,4,4,price_cv,0.51,价格变异系数 CV 0.51（代表池 n=5）,3.95,
+dog_feeding,3,1,2,4,3,2,12,5,50.0,8490.0,coldest,0.75,1,2,price_cv,0.306,价格变异系数 CV 0.31（代表池 n=5）,2.4,competition
+dog_grooming,5,3,4,2,1,2,4,1,250.0,2553.0,jecoo,0.5,3,4,price_cv,0.0,价格变异系数 CV 0.00（代表池 n=1）,3.1,logistics

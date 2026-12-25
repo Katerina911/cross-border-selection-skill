@@ -1,0 +1,98 @@
+# 案例三：Amazon 美国站宠物清洁与如厕消耗品
+# 数据来源：2026-11-28 保存的公开搜索页快照，每个类目前 20 个唯一商品。
+
+[meta]
+platform = "amazon_us"
+category_tree = "pet_hygiene_consumables"
+persona = "国内个人小卖家：预算有限，目标月销 100 件，优先选择小件日用消耗品"
+data_source = "Amazon 美国站公开搜索页快照（2026-11-28），人工保存后整理；未使用爬虫"
+run_date = "2026-11-28"
+
+[io]
+input_csv = "input_pool.csv"
+
+[filter]
+brand_stopwords = ["dog","cat","pet","puppy","kitten","the","new","pack","unscented","scented"]
+
+[filter.verdicts]
+kept = ["Dog poop bags", "Pee pads", "Pet wipes", "Stain and odor remover"]
+
+[[filter.verdicts.excluded]]
+name = "宠物食品和零食"
+grade = "C"
+rules = "S1"
+reason = "需要食品和标签合规"
+
+[[filter.verdicts.excluded]]
+name = "驱虫与药品"
+grade = "C"
+rules = "S1"
+reason = "农药和药品监管门槛高"
+
+[cleaning]
+electronic_keywords = ["electric","automatic","rechargeable","battery","smart","camera"]
+oversize_keywords = ["furniture","floor cleaner","vacuum","bathtub","pool"]
+dedup = "highest_sales"
+dedup_title_normalize = true
+
+[hardcalc]
+target_month_sales = 100
+capacity_share = 0.20
+entry_price_quantile = 0.75
+default_cost_ratio = 0.25
+procurement_cost = {}
+overhead = { first_freight = 0.08, commission = 0.15, ads = 0.12, returns = 0.03 }
+fba_tiers = [
+    { max_price = 12.0, fee = 3.5 },
+    { max_price = 25.0, fee = 4.5 },
+    { max_price = 40.0, fee = 5.5 },
+    { max_price = 9999.0, fee = 7.0 },
+]
+margin_hard_floor = 0.10
+margin_warning_line = 0.15
+
+[scorecard]
+weights = { demand = 0.15, competition = 0.25, margin = 0.25, differentiation = 0.20, logistics = 0.10, supply = 0.05 }
+demand_bands = [
+    { min = 200, score = 5 }, { min = 100, score = 4 },
+    { min = 50, score = 3 }, { min = 20, score = 2 },
+]
+competition_review_bands = [
+    { max = 500, score = 5 }, { max = 2000, score = 4 },
+    { max = 3000, score = 3 }, { max = 8000, score = 2 },
+]
+competition_share_bands = [
+    { max = 0.30, score = 5 }, { max = 0.50, score = 4 },
+    { max = 0.70, score = 3 }, { max = 0.85, score = 2 },
+]
+competition_aggregation = "min"
+margin_bands = [
+    { min = 0.25, score = 5 }, { min = 0.20, score = 4 },
+    { min = 0.15, score = 3 }, { min = 0.10, score = 2 },
+]
+differentiation_metric = "price_cv"
+diff_cv_bands = [
+    { min = 0.45, score = 5 }, { min = 0.30, score = 4 }, { min = 0.15, score = 3 },
+]
+diff_niche_bands = [
+    { min = 0.40, score = 5 }, { min = 0.30, score = 4 },
+    { min = 0.20, score = 3 }, { min = 0.10, score = 2 },
+]
+niche_rating_floor = 4.3
+veto_floor = 2
+manual_scores.logistics = { "Dog poop bags" = 4, "Pee pads" = 3, "Pet wipes" = 4, "Stain and odor remover" = 3 }
+manual_scores.supply = { "Dog poop bags" = 5, "Pee pads" = 5, "Pet wipes" = 4, "Stain and odor remover" = 3 }
+manual_basis.logistics = "按体积重量、包装形态和化学品合规人工评分"
+manual_basis.supply = "按国内代工成熟度和小批量采购便利性人工评分"
+
+[validation]
+perturb_trials = 2000
+perturb_jitter = 0.5
+perturb_seed = 7
+bootstrap_trials = 2000
+bootstrap_seed = 42
+stability_alarm = 0.20
+
+[report]
+title = "选品工具案例：宠物清洁与如厕消耗品"
+out_dir = "output"

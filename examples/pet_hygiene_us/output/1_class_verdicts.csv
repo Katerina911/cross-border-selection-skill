@@ -1,0 +1,7 @@
+﻿class,verdict,rules,reason
+Dog poop bags,kept,,
+Pee pads,kept,,
+Pet wipes,kept,,
+Stain and odor remover,kept,,
+宠物食品和零食,C,S1,需要食品和标签合规
+驱虫与药品,C,S1,农药和药品监管门槛高

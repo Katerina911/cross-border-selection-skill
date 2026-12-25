@@ -1,0 +1,9 @@
+﻿subcat,n_raw,n,median_price,entry_price,procurement_cost,fba_fee,overhead_pct,net_margin,capacity_total_units,capacity_at_share,capacity_ok,margin_ok,gray_zone,rev_p25,rev_p75,verdict
+cat_collars,15,14,12.84,16.49,1.1,4.5,0.38,0.2804,991,198,True,True,False,255.9,949.0,PASS
+cat_feeding,8,4,22.99,31.74,7.93,5.5,0.38,0.1967,800,160,True,True,False,949.5,1626.8,PASS
+cat_grooming,3,2,8.28,9.13,2.28,3.5,0.38,-0.0131,200,40,False,False,False,424.5,474.5,FAIL
+cat_toys,5,4,8.48,10.73,2.68,3.5,0.38,0.0439,434,87,False,False,False,479.4,1674.1,FAIL
+dog_collars,10,5,17.99,22.99,5.75,4.5,0.38,0.1743,562,112,True,True,False,899.5,1647.5,PASS
+dog_feeding,12,5,19.99,19.99,5.0,4.5,0.38,0.1449,800,160,True,True,True,1649.5,1799.5,PASS
+dog_grooming,4,1,39.99,39.99,10.0,5.5,0.38,0.2325,850,170,True,True,False,1967.5,1967.5,PASS
+dog_toys,3,3,14.45,15.72,3.93,4.5,0.38,0.0837,250,50,False,False,False,785.8,1606.0,FAIL

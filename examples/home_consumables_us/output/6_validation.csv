@@ -1,0 +1,3 @@
+﻿candidate,weighted,rank_weighted,topsis,rank_topsis,boot_median,boot_p05,boot_p95,p_rank1,p_veto
+disposable face towels,3.85,1,0.611,1,3.85,3.6,4.1,0.78,0.137
+washing machine cleaner tablets,3.55,2,0.389,2,3.55,3.1,3.8,0.215,0.052

@@ -1,0 +1,5 @@
+﻿subcat,n_raw,n,median_price,entry_price,procurement_cost,fba_fee,overhead_pct,net_margin,capacity_total_units,capacity_at_share,capacity_ok,margin_ok,gray_zone,rev_p25,rev_p75,verdict
+Cat shampoo,20,20,14.93,17.57,4.39,4.5,0.38,0.1139,28600,5720,True,True,True,2396.1,17797.6,PASS
+Cat slow feeder,20,18,13.96,16.61,4.15,4.5,0.38,0.099,29400,5880,True,False,False,3374.3,12108.8,FAIL
+Dog shampoo,20,20,17.57,30.07,7.52,5.5,0.38,0.1871,51700,10340,True,True,False,15558.4,81589.9,PASS
+Dog slow feeder,20,20,15.72,22.5,5.63,4.5,0.38,0.17,18500,3700,True,True,False,5650.1,18111.2,PASS

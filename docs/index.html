@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="跨境电商选品决策台：选择商品数据，设置卖家目标与权重，完成清洗、测算、排名和决策建议。">
+  <title>跨境选品决策台</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#workspace" data-view-link="workspace">
+        <span class="brand-mark">选</span>
+        <span>
+          <strong>跨境选品决策台</strong>
+          <small>Selection Workbench</small>
+        </span>
+      </a>
+      <nav class="view-tabs" aria-label="主页面">
+        <button class="view-tab active" type="button" data-view-target="workspace">选品工作台</button>
+        <button class="view-tab" type="button" data-view-target="about">项目说明</button>
+        <button class="view-tab" type="button" data-view-target="files">文件下载</button>
+      </nav>
+      <a class="download-link" href="downloads/项目源代码与数据.zip">下载代码</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="app-view active" id="view-workspace">
+      <div class="shell workspace-shell">
+        <div class="workspace-heading">
+          <div>
+            <div class="heading-meta">
+              <p class="eyebrow">跨境选品工具</p>
+              <span class="live-badge"><i></i>在线可操作</span>
+            </div>
+            <h1>从商品数据到类目排名</h1>
+          </div>
+          <p>选择案例或上传 CSV，拖动权重或修改目标后，结果会自动重新计算。所有数据只在当前浏览器中处理。</p>
+        </div>
+
+        <div class="workbench">
+          <aside class="control-panel" aria-label="分析参数">
+            <div class="panel-step">
+              <span>01</span>
+              <div>
+                <h2>选择数据</h2>
+                <p>使用已有案例，或上传自己核对过的商品表。</p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="dataset">数据案例</label>
+              <select id="dataset">
+                <option value="pet">宠物用品 · 89 条</option>
+                <option value="home">家居消耗品 · 40 条</option>
+                <option value="hygiene">宠物清洁与如厕 · 80 条</option>
+                <option value="care">宠物洗护与慢食 · 80 条</option>
+                <option value="upload">上传自己的 CSV</option>
+              </select>
+              <p class="help">内置 4 个案例，也可以上传自己的 CSV。</p>
+            </div>
+
+            <div class="upload-field" id="uploadField" hidden>
+              <label for="csvFile">商品数据 CSV</label>
+              <input id="csvFile" type="file" accept=".csv,text/csv">
+              <p class="help">必填：category、price_usd、month_sold_est、review_num、month_sales_est_usd。</p>
+              <a class="template-link" href="downloads/选品数据模板.csv">下载 CSV 模板</a>
+            </div>
+
+            <div class="panel-step spaced">
+              <span>02</span>
+              <div>
+                <h2>填写卖家目标</h2>
+                <p>目标月销和可得份额会进入容量判断。</p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="targetSales">目标月销量 <span id="targetSalesValue">100 件</span></label>
+              <input id="targetSales" type="range" min="20" max="500" step="10" value="100">
+            </div>
+
+            <div class="two-fields">
+              <div class="field">
+                <label for="share">可得份额</label>
+                <select id="share"><option value="0.1">10%</option><option value="0.2" selected>20%</option><option value="0.3">30%</option></select>
+              </div>
+              <div class="field">
+                <label for="veto">短板否决线</label>
+                <select id="veto"><option value="1">低于 1 分</option><option value="2" selected>低于 2 分</option><option value="3">低于 3 分</option></select>
+              </div>
+            </div>
+
+            <div class="panel-step spaced">
+              <span>03</span>
+              <div>
+                <h2>调整评分权重</h2>
+                <p>权重会自动换算为比例，不需要手动凑成 100。</p>
+              </div>
+            </div>
+
+            <fieldset class="weights-form">
+              <legend>六维权重</legend>
+              <div class="weight-row"><label for="w-demand">需求规模</label><input id="w-demand" data-weight="demand" type="range" min="0" max="40" value="15"><output>15</output></div>
+              <div class="weight-row"><label for="w-comp">竞争强度</label><input id="w-comp" data-weight="competition" type="range" min="0" max="40" value="25"><output>25</output></div>
+              <div class="weight-row"><label for="w-margin">毛利空间</label><input id="w-margin" data-weight="margin" type="range" min="0" max="40" value="25"><output>25</output></div>
+              <div class="weight-row"><label for="w-diff">差异化空间</label><input id="w-diff" data-weight="differentiation" type="range" min="0" max="40" value="20"><output>20</output></div>
+              <div class="weight-row"><label for="w-log">物流合规</label><input id="w-log" data-weight="logistics" type="range" min="0" max="40" value="10"><output>10</output></div>
+              <div class="weight-row"><label for="w-supply">供应链可控</label><input id="w-supply" data-weight="supply" type="range" min="0" max="40" value="5"><output>5</output></div>
+              <p class="help">当前合计：<strong id="weightTotal">100</strong>。</p>
+            </fieldset>
+
+            <button id="runButton" class="run-btn" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z"></path></svg>
+              生成分析结果
+            </button>
+            <p id="runStatus" class="status" role="status">已载入宠物用品案例，修改参数后会自动重算。</p>
+          </aside>
+
+          <section class="result-panel" aria-live="polite">
+            <div class="result-header">
+              <div>
+                <p class="mini-label" id="caseSource">项目原始数据池</p>
+                <h2 id="caseName">宠物用品案例</h2>
+                <p id="caseSubtitle">89 条官网核对池，展示原项目终评结果。</p>
+              </div>
+              <div class="result-actions">
+                <span class="auto-update"><i></i>自动更新</span>
+                <button id="downloadButton" class="download-result-btn" type="button">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 3v11"></path>
+                    <path d="m7.5 9.5 4.5 4.5 4.5-4.5"></path>
+                    <path d="M5 19h14"></path>
+                  </svg>
+                  下载排名 CSV
+                </button>
+              </div>
+            </div>
+
+            <div class="metrics">
+              <div><span>原始商品</span><strong id="metricRaw">—</strong></div>
+              <div><span>清洗后保留</span><strong id="metricKept">—</strong></div>
+              <div><span>参与评分</span><strong id="metricCategories">—</strong></div>
+              <div><span>当前第一</span><strong id="metricWinner">—</strong></div>
+            </div>
+
+            <div class="funnel" id="funnel"></div>
+
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>排名</th>
+                    <th>类目</th>
+                    <th>加权得分</th>
+                    <th>切入价</th>
+                    <th>净毛利率</th>
+                    <th>评论中位数</th>
+                    <th>状态</th>
+                  </tr>
+                </thead>
+                <tbody id="rankingBody"></tbody>
+              </table>
+            </div>
+
+            <div class="explanation">
+              <div class="explanation-head">
+                <h3>结果说明</h3>
+                <span>根据当前参数生成</span>
+              </div>
+              <div id="explanation"></div>
+            </div>
+
+            <div class="decision-box" id="decisionBox"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-about">
+      <div class="shell about-shell">
+        <div class="about-heading">
+          <p class="eyebrow">项目说明</p>
+          <h1>这个工具解决什么问题</h1>
+          <p>它帮助没有经验的跨境卖家把商品数据、卖家目标、风险偏好和评分规则放进同一条流程，减少凭感觉选品。</p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card">
+            <span>01</span>
+            <h2>先排除不适合的商品</h2>
+            <p>强认证、带电、大件、强季节性和高风险商品先排除，避免在错误类目上继续投入时间。</p>
+          </article>
+          <article class="about-card">
+            <span>02</span>
+            <h2>把数据可信度说清楚</h2>
+            <p>第三方快照只用于定位，商品价格、评分、评论和在售状态回到官网核对，无法核实的记录不进入评分。</p>
+          </article>
+          <article class="about-card">
+            <span>03</span>
+            <h2>把人工判断写成参数</h2>
+            <p>目标月销、费用、权重、否决线、清洗规则和人工评分都由使用者提供，程序负责一致执行和保存依据。</p>
+          </article>
+          <article class="about-card">
+            <span>04</span>
+            <h2>输出可核查的排名</h2>
+            <p>程序同时给出清洗结果、容量与毛利、六维得分、短板否决、TOPSIS 排名和稳定性检查。</p>
+          </article>
+        </div>
+
+        <div class="result-summary">
+          <div>
+            <span>主案例</span>
+            <strong>猫项圈</strong>
+            <p>加权得分 4.30，TOPSIS 0.841，估算净毛利率 25.8%。</p>
+          </div>
+          <div>
+            <span>发现</span>
+            <strong>耐用性</strong>
+            <p>三家头部商品页的评论摘要都把耐用性作为共同负面主题。</p>
+          </div>
+          <div>
+            <span>工具验证</span>
+            <strong>4 个案例</strong>
+            <p>宠物主案例之外，另完成家居、宠物清洁、宠物洗护三组数据运行。</p>
+          </div>
+        </div>
+
+        <div class="scope-panel">
+          <h2>使用边界</h2>
+          <p>工具不自动抓取平台数据，也不替代采购价、供应商、认证和真实店铺验证。补充案例用于证明流程可复用，不作为新的最终投资结论。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="app-view" id="view-files">
+      <div class="shell files-shell">
+        <div class="about-heading">
+          <p class="eyebrow">文件下载</p>
+          <h1>项目报告、答辩材料与源代码</h1>
+          <p>核心文件存放在同一站点，不需要访问外部链接。</p>
+        </div>
+
+        <div class="file-list">
+          <a href="downloads/最终报告_智能贸易项目二.pdf">
+            <span>PDF · 7 页</span>
+            <strong>项目报告</strong>
+            <p>选品、营销尽调、方案、验证和工具化。</p>
+            <em>打开报告</em>
+          </a>
+          <a href="downloads/项目二_答辩PPT_原始版.pptx">
+            <span>PPTX · 原始版本</span>
+            <strong>课程答辩 PPT</strong>
+            <p>团队已经用于课堂答辩的原始文件。</p>
+            <em>打开 PPT</em>
+          </a>
+          <a href="downloads/项目源代码与数据.zip">
+            <span>ZIP</span>
+            <strong>源代码与数据</strong>
+            <p>网页版、命令行、参数、案例和输出。</p>
+            <em>下载文件</em>
+          </a>
+          <a href="downloads/项目展示页离线包.zip">
+            <span>ZIP</span>
+            <strong>离线展示包</strong>
+            <p>网络不稳定时下载，解压后本地打开。</p>
+            <em>下载文件</em>
+          </a>
+        </div>
+
+        <p class="offline-note">离线包解压后，双击其中的 <code>docs/index.html</code> 即可使用。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <span>跨境选品决策台</span>
+      <span>项目二 · 2026 年秋季学期</span>
+    </div>
+  </footer>
+
+  <script src="data/cases.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

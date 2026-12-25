@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+/output/
+.ppt-*/
+.report-*/
+.chrome-*/
+.edge-*/
+.chrome-profile*/
+.edge-profile*/

@@ -1,0 +1,3 @@
+﻿subcat,n_raw,n,median_price,entry_price,procurement_cost,fba_fee,overhead_pct,net_margin,capacity_total_units,capacity_at_share,capacity_ok,margin_ok,gray_zone,rev_p25,rev_p75,verdict
+disposable face towels,20,20,13.28,23.7,5.92,4.5,0.38,0.1801,260950,52190,True,True,False,12177.4,178701.4,PASS
+washing machine cleaner tablets,20,20,15.98,18.49,4.62,4.5,0.38,0.1266,71300,14260,True,True,True,12939.8,62967.7,PASS

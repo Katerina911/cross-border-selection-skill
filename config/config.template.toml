@@ -1,0 +1,103 @@
+# ============================================================================
+# 跨境选品七层漏斗 · 参数表模板
+# 换一个大类/平台 = 复制本文件 → 改参数 → 放数据池 CSV → 跑同一命令
+# 铁律：代码里不藏数，所有"人拍板"的决策都写在这里，改参数请留痕（git commit）
+# ============================================================================
+
+[meta]
+platform = "amazon_us"                 # 校准平台：亚马逊美国站；流程与平台解耦，换平台只换数据源
+category_tree = "your_category"        # 大类：任意（宠物用品 / 厨房用品 / 户外……）
+persona = "一句话写清卖家画像：规模、货源、预算、目标"   # 所有阈值都为这个画像服务
+data_source = "授权数据服务商导出 + 平台官网人工逐条核对（不做任何抓取）"
+run_date = "2026-12-24"
+
+[io]
+input_csv = "input_pool.csv"           # 核对后的数据池（相对本 config 所在目录）
+
+# ---------------------------------------------------------------- 第 1 层 类目判定
+[filter]
+brand_stopwords = ["cat", "dog", "pet", "puppy", "kitten", "the", "new"]  # 品牌识别时排除的通用首词
+
+[filter.verdicts]
+# 类目级"六条排除标准"的人工判定结果，逐条留痕（这是上游 35→8 那一步的落地）
+kept = ["cat_collars"]                 # 进入数据池的类目，键 = species_subcat，与数据池两列拼合一致
+
+[[filter.verdicts.excluded]]
+name = "示例：主粮（被排除的类目写这里）"
+grade = "C"                            # C=排除 / B=待定（补数据后二次判定）
+rules = "S1+S3"
+reason = "需 FDA/AAFCO 注册审核；大宗重货运费占比高"
+
+# ---------------------------------------------------------------- 第 4 层 清洗
+[cleaning]
+# R1 电子款 / R2 大件：标题命中关键词即剔（通用实现用标题口径；也可换成类目叶名口径）
+electronic_keywords = ["automatic", "usb", "rechargeable", "electric", "led", "fountain", "water pump"]
+oversize_keywords = ["pool", "tub", "bathtub", "kiddie"]
+dedup = "highest_sales"                # R3 变体去重保留口径：highest_sales | median_price | off
+dedup_title_normalize = true           # true：去掉括号内颜色/尺寸词后判定同款
+
+# ---------------------------------------------------------------- 第 5 层 三项硬算
+[hardcalc]
+target_month_sales = 100               # 卖家画像的月销目标（件）
+capacity_share = 0.20                  # 容量校验：核对全池月销总量 × 可得份额 ≥ 目标
+entry_price_quantile = 0.75            # 切入价 = 代表池价格 75 分位（差异化定位，不打低价战）
+default_cost_ratio = 0.25              # 无实价时采购成本 = 售价 × 25%
+procurement_cost = {}                  # 1688 实价（USD）按类目覆盖默认值，如 { cat_collars = 1.10 }
+overhead = { first_freight = 0.08, commission = 0.15, ads = 0.12, returns = 0.03 }  # 合计 38%
+fba_tiers = [                          # FBA 档费按切入价分档
+    { max_price = 12.0, fee = 3.5 },
+    { max_price = 25.0, fee = 4.5 },
+    { max_price = 40.0, fee = 5.5 },
+    { max_price = 9999.0, fee = 7.0 },
+]
+margin_hard_floor = 0.10               # 毛利硬底线：低于直接出局
+margin_warning_line = 0.15             # 毛利警戒线：10%~15% 为"踩线存活"（毛利分只有 2 分）
+
+# ---------------------------------------------------------------- 第 6 层 六维评分
+[scorecard]
+# 权重为"个人小卖家"画像定制：竞争与毛利是生死项占一半；物流/供应链区分度低权重大
+weights = { demand = 0.15, competition = 0.25, margin = 0.25, differentiation = 0.20, logistics = 0.10, supply = 0.05 }
+demand_bands = [                       # 需求规模：月销件数中位数分档（核对全池）
+    { min = 200, score = 5 }, { min = 100, score = 4 },
+    { min = 50, score = 3 }, { min = 20, score = 2 },
+]                                      # 未命中 → 1
+competition_review_bands = [           # 竞争强度·评论门槛：评论数中位数（越低越好进）
+    { max = 500, score = 5 }, { max = 1500, score = 4 },
+    { max = 3000, score = 3 }, { max = 8000, score = 2 },
+]
+competition_share_bands = [            # 竞争强度·头部集中度：单一品牌份额
+    { max = 0.30, score = 5 }, { max = 0.50, score = 4 },
+    { max = 0.70, score = 3 }, { max = 0.85, score = 2 },
+]
+competition_aggregation = "min"        # 两个竞争分取低者（按最坏情况算）
+margin_bands = [
+    { min = 0.25, score = 5 }, { min = 0.20, score = 4 },
+    { min = 0.15, score = 3 }, { min = 0.10, score = 2 },
+]
+differentiation_metric = "price_cv"    # price_cv（终评口径）| niche_rate（初评口径）
+diff_cv_bands = [                      # 差异化空间·价格变异系数 CV
+    { min = 0.45, score = 5 }, { min = 0.30, score = 4 }, { min = 0.15, score = 3 },
+]                                      # 未命中 → 2
+diff_niche_bands = [                   # 差异化空间·niche率（评分高且评论低的款占比）
+    { min = 0.40, score = 5 }, { min = 0.30, score = 4 },
+    { min = 0.20, score = 3 }, { min = 0.10, score = 2 },
+]
+niche_rating_floor = 4.3
+veto_floor = 2                         # 短板否决：任一维 < 2 直接淘汰，防止平均分掩盖致命短板
+manual_scores.logistics = {}           # 人工维度：物流合规，每类目 1-5 分，如 { cat_collars = 5 }
+manual_scores.supply = {}              # 人工维度：供应链可控，每类目 1-5 分
+manual_basis.logistics = "打分依据写在这里：体积重量+认证门槛（对齐 S3/S4 核对结果）"
+manual_basis.supply = "打分依据写在这里：代工成熟度+小批量可行性（对齐 S6）"
+
+# ---------------------------------------------------------------- 第 7 层 三重验证
+[validation]
+perturb_trials = 2000                  # 权重扰动次数
+perturb_jitter = 0.5                   # ±50% 区间
+perturb_seed = 7
+bootstrap_trials = 2000                # bootstrap 有放回重抽次数
+bootstrap_seed = 42
+stability_alarm = 0.20                 # 冠军翻转/不稳报警线
+
+[report]
+title = "选品挖掘标准化报告"
+out_dir = "output"

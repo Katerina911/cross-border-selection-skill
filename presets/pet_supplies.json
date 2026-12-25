@@ -1,0 +1,170 @@
+{
+  "target_units": 100,
+  "share_tiers": [
+    0.05,
+    0.1,
+    0.15
+  ],
+  "head_freight": 0.08,
+  "commission": 0.15,
+  "ad_ratio": 0.12,
+  "return_rate": 0.03,
+  "fba_tiers": [
+    [
+      12,
+      3.5
+    ],
+    [
+      25,
+      4.5
+    ],
+    [
+      40,
+      5.5
+    ],
+    [
+      999999,
+      7.0
+    ]
+  ],
+  "margin_warning": 0.15,
+  "veto_threshold": 2,
+  "purchase_ratio": 0.25,
+  "clean_mode": "reuse",
+  "electronic_keywords": [
+    "电子",
+    "电动",
+    "充电",
+    "插电",
+    "电池",
+    "喂食器",
+    "饮水机",
+    "摄像头",
+    "electric",
+    "battery",
+    "automatic",
+    "smart",
+    "camera",
+    "fountain"
+  ],
+  "bulky_keywords": [
+    "浴缸",
+    "泳池",
+    "狗屋",
+    "围栏",
+    "笼子",
+    "猫砂盆",
+    "tub",
+    "pool",
+    "house",
+    "cage",
+    "crate",
+    "litter box"
+  ],
+  "variant_dedupe": true,
+  "weights": {
+    "需求规模": 0.15,
+    "竞争强度": 0.25,
+    "毛利空间": 0.25,
+    "差异化空间": 0.2,
+    "物流合规": 0.1,
+    "供应链可控": 0.05
+  },
+  "demand_bins": [
+    [
+      200,
+      5
+    ],
+    [
+      100,
+      4
+    ],
+    [
+      50,
+      3
+    ],
+    [
+      20,
+      2
+    ]
+  ],
+  "conc_bins": [
+    [
+      0.3,
+      5
+    ],
+    [
+      0.5,
+      4
+    ],
+    [
+      0.7,
+      3
+    ],
+    [
+      0.85,
+      2
+    ]
+  ],
+  "rev_bins": [
+    [
+      500,
+      5
+    ],
+    [
+      2000,
+      4
+    ],
+    [
+      3000,
+      3
+    ],
+    [
+      10000,
+      2
+    ]
+  ],
+  "margin_bins": [
+    [
+      0.25,
+      5
+    ],
+    [
+      0.2,
+      4
+    ],
+    [
+      0.15,
+      3
+    ],
+    [
+      0.1,
+      2
+    ]
+  ],
+  "diff_bins": [
+    [
+      0.45,
+      5
+    ],
+    [
+      0.3,
+      4
+    ],
+    [
+      0.15,
+      3
+    ]
+  ],
+  "logistics_score": 5,
+  "supply_score": 3,
+  "entry_percentile": 0.75,
+  "top_share_assumption": 0.3,
+  "real_cost": {
+    "cat collars": 1.1
+  },
+  "currency_rate": 7.2,
+  "n_boot": 2000,
+  "boot_seed": 42,
+  "sensitivity_jitter": 0.5
+}
