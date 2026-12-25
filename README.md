@@ -15,7 +15,7 @@
 | --- | --- |
 | 类目筛选 | 35 个子类目筛到 8 个候选，最终锁定猫项圈 |
 | 数据核对 | 320 条采样，89 条实测池，清洗后保留 66 条 |
-| 综合评分 | 4.30，排名第一；TOPSIS 0.841 |
+| 综合评分 | 4.30，排名第一；TOPSIS（逼近理想解排序法）0.841 |
 | 商业假设 | 切入价 15.49 美元，估算净毛利率 25.8% |
 | 稳定性 | 权重扰动首位翻转 0%；重复抽样保持第一概率 81.2% |
 | 工具复用 | 同一程序跑通 4 个案例：宠物用品、家居消耗品、宠物清洁与如厕、宠物洗护与慢食 |
@@ -27,7 +27,7 @@
 3. 使用授权数据采样并回到 Amazon 官网逐条核对，形成 89 条实测池。
 4. 清洗电子、大件和变体，保留 66 条有效样本。
 5. 计算市场容量和净毛利，再用需求、竞争、毛利、差异化、物流、供应链六维评分。
-6. 使用短板否决、TOPSIS、权重扰动和重复抽样检查排名稳定性。
+6. 使用短板否决、TOPSIS、权重扰动和重复抽样（bootstrap）检查排名稳定性。
 7. 通过竞品和评论尽调识别耐用性共同痛点，提出三阶段营销方案与验证设计。
 8. 将权重、费用、阈值、类目规则和人工评分参数化，封装为网页版和命令行工具。
 
@@ -68,38 +68,39 @@
 | AI 参与说明 | [reports/AI使用说明.md](reports/AI使用说明.md) |
 | Prompt 记录 | [docs/Prompt记录.md](docs/Prompt记录.md) |
 
-## 仓库结构
+## 仓库结构与中文说明
 
-```text
-.
-├─ 智能贸易项目二_期末报告.docx
-├─ 智能贸易项目二_期末报告.pdf
-├─ README.md
-├─ SKILL.md
-├─ app.py
-├─ engine/
-├─ skill/
-├─ config/
-├─ data/
-├─ examples/
-│  ├─ pet_supplies_us/
-│  ├─ home_consumables_us/
-│  ├─ pet_hygiene_us/
-│  └─ pet_care_us/
-├─ reports/
-├─ docs/
-│  ├─ index.html
-│  ├─ app.js
-│  ├─ styles.css
-│  ├─ data/cases.js
-│  ├─ Prompt记录.md
-│  ├─ 方法说明-七层漏斗.md
-│  └─ SOP-人工步骤检查单.md
-├─ presentation/
-│  └─ 项目二_答辩PPT_原始版.pptx
-├─ assets/
-└─ scripts/
-```
+代码目录和文件名保留常见的工程名称，方便直接运行；下面用中文说明每个位置的作用。
+
+| 位置 | 中文说明 |
+| --- | --- |
+| `智能贸易项目二_期末报告.pdf` | 项目终稿报告，共 7 页 |
+| `智能贸易项目二_期末报告.docx` | 报告可编辑原稿 |
+| `presentation/项目二_答辩PPT_原始版.pptx` | 团队已经完成的原始答辩 PPT |
+| `README.md` | 项目入口总说明 |
+| `SKILL.md` | 可复用的标准选品流程 |
+| `app.py` | Streamlit 网页版入口 |
+| `engine/` | 网页版计算引擎 |
+| `skill/` | 零依赖命令行流程和课程程序副本 |
+| `config/` | 参数模板与配置说明 |
+| `data/` | 宠物主案例数据、数据模板 |
+| `examples/` | 四个可运行案例 |
+| `examples/pet_supplies_us/` | 宠物用品主案例 |
+| `examples/home_consumables_us/` | 家居消耗品补充案例 |
+| `examples/pet_hygiene_us/` | 宠物清洁与如厕案例 |
+| `examples/pet_care_us/` | 宠物洗护与慢食案例 |
+| `reports/` | 四项课程交付文档与 AI 使用说明 |
+| `docs/index.html` | 在线选品工作台页面 |
+| `docs/app.js` | 工作台交互、切换案例和计算逻辑 |
+| `docs/styles.css` | 页面样式 |
+| `docs/data/cases.js` | 四个案例的前端数据 |
+| `docs/Prompt记录.md` | AI 关键对话与人工修改记录 |
+| `docs/方法说明-七层漏斗.md` | 七层筛选方法的详细解释 |
+| `docs/SOP-人工步骤检查单.md` | 必须由人完成的检查和记录步骤 |
+| `assets/` | README 中使用的作品页面截图 |
+| `scripts/` | 报告生成和项目自动检查脚本 |
+
+项目输入数据中的字段名属于通用 CSV 规范，例如 `category`、`price_usd`、`review_num` 等，因此保留英文原名；对应中文含义见下方“输入数据”一节。
 
 ## 运行网页版
 

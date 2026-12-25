@@ -274,7 +274,7 @@
     $("#metricRaw").textContent = `${result.rawCount} 条`;
     $("#metricKept").textContent = `${result.keptCount} 条`;
     $("#metricCategories").textContent = `${result.categories.length} 类`;
-    $("#metricWinner").textContent = result.winner ? result.winner.category : "无候选";
+    $("#metricWinner").textContent = result.winner ? displayCategory(result.winner.category) : "无候选";
     $("#caseSource").textContent = caseConfig.source;
     $("#caseName").textContent = caseConfig.name;
     $("#caseSubtitle").textContent = caseConfig.subtitle;
@@ -292,7 +292,7 @@
         : `<span class="badge pass">${item.capacityPass ? "容量过线" : "容量偏低"}</span>`;
       return `<tr class="${!item.vetoed && item.rank === 1 ? "winner" : ""}">
         <td>${rank}</td>
-        <td>${escapeHtml(item.category)}</td>
+        <td>${escapeHtml(displayCategory(item.category))}</td>
         <td>${item.weighted.toFixed(2)}</td>
         <td>${currency(item.entryPrice)}</td>
         <td>${percent(item.netMargin)}</td>
@@ -320,24 +320,24 @@
             <div class="bar"><i style="width:${value * 20}%"></i></div>
             <strong>${value}</strong>
           </div>`).join("");
-        return `<div class="score-card"><h4>${escapeHtml(item.category)}</h4>${rows}</div>`;
+        return `<div class="score-card"><h4>${escapeHtml(displayCategory(item.category))}</h4>${rows}</div>`;
       }).join("");
 
     $("#explanation").innerHTML = `
-      <p><strong>${escapeHtml(winner.category)}</strong> 当前排名第一，加权得分 ${winner.weighted.toFixed(2)}。主要优势为${escapeHtml(strongest)}；相对较弱的是${escapeHtml(dimensionName(weakest[0]))} ${weakest[1]} 分。</p>
+      <p><strong>${escapeHtml(displayCategory(winner.category))}</strong> 当前排名第一，加权得分 ${winner.weighted.toFixed(2)}。主要优势为${escapeHtml(strongest)}；相对较弱的是${escapeHtml(dimensionName(weakest[0]))} ${weakest[1]} 分。</p>
       <p>清洗方式：${escapeHtml(result.cleanMode)}。净毛利按 38% 综合费率和 FBA 档费计算；采购成本优先使用数据中的实价，没有实价时按售价的 25% 估算。</p>
       <div class="score-grid">${cards}</div>`;
 
     const vetoCount = result.categories.filter((item) => item.vetoed).length;
     const suggestions = [
-      `核实 ${escapeHtml(winner.category)} 的采购价、体积重量、认证和供应商交期。`,
+      `核实 ${escapeHtml(displayCategory(winner.category))} 的采购价、体积重量、认证和供应商交期。`,
       "补充至少 20 条同类竞品数据，并重新检查排名是否稳定。",
       "确认利润和供应链后，再进入营销尽调与小规模测试。",
     ];
     $("#decisionBox").innerHTML = `
       <div>
         <span class="mini-label">下一步建议</span>
-        <h3>${escapeHtml(winner.category)} 可以进入验证，但还不能直接备货</h3>
+        <h3>${escapeHtml(displayCategory(winner.category))} 可以进入验证，但还不能直接备货</h3>
       </div>
       <ol>${suggestions.map((item) => `<li>${item}</li>`).join("")}</ol>
       <p class="decision-note">当前共有 ${vetoCount} 个类目触发短板否决；容量判断使用 ${Math.round(Number($("#share").value) * 100)}% 份额和 ${Number($("#targetSales").value)} 件月销目标。</p>`;
@@ -360,6 +360,29 @@
       differentiation: "差异化空间",
       logistics: "物流合规",
       supply: "供应链可控"
+    }[key] || key;
+  }
+
+  function displayCategory(key) {
+    return {
+      "cat collars": "猫项圈",
+      "cat feeding": "猫喂食",
+      "cat grooming": "猫美容",
+      "cat toys": "猫玩具",
+      "dog collars": "狗项圈",
+      "dog feeding": "狗喂食",
+      "dog grooming": "狗美容",
+      "dog toys": "狗玩具",
+      "disposable face towels": "一次性洁面巾",
+      "washing machine cleaner tablets": "洗衣机清洁块",
+      "Dog poop bags": "狗拾便袋",
+      "Pee pads": "宠物尿垫",
+      "Pet wipes": "宠物湿巾",
+      "Stain and odor remover": "除渍除味剂",
+      "Dog shampoo": "狗洗发水",
+      "Cat shampoo": "猫洗发水",
+      "Dog slow feeder": "狗慢食碗",
+      "Cat slow feeder": "猫慢食碗"
     }[key] || key;
   }
 
@@ -410,7 +433,7 @@
     const header = ["排名", "类目", "加权得分", "样本数", "切入价USD", "净毛利率", "评论中位数", "状态"];
     const rows = latestResult.categories.map((item) => [
       item.rank || "",
-      item.category,
+      displayCategory(item.category),
       item.weighted.toFixed(3),
       item.n,
       item.entryPrice.toFixed(2),
