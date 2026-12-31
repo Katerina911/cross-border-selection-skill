@@ -85,7 +85,7 @@ AI 辅助生成 3 个中文标题、5 条五点描述、4 个增强详情页模�
 | 方法说明 | [docs/方法说明-七层漏斗.md](docs/方法说明-七层漏斗.md) |
 | 人工步骤检查单 | [docs/SOP-人工步骤检查单.md](docs/SOP-人工步骤检查单.md) |
 | AI 参与说明 | [reports/AI使用说明.md](reports/AI使用说明.md) |
-| Prompt 记录 | [docs/Prompt记录.md](docs/Prompt记录.md) |
+| 关键 Prompt 与团队判断 | [docs/Prompt记录.md](docs/Prompt记录.md) |
 
 ## 仓库结构与中文说明
 
@@ -114,7 +114,7 @@ AI 辅助生成 3 个中文标题、5 条五点描述、4 个增强详情页模�
 | `docs/styles.css` | 页面样式 |
 | `docs/data/cases.js` | 四个案例的前端数据 |
 | `docs/marketing/` | 页面样机、A/B 对比和审计结果入口 |
-| `docs/Prompt记录.md` | AI 关键对话与人工修改记录 |
+| `docs/Prompt记录.md` | 规范化 Prompt、团队判断、否决与迭代记录 |
 | `docs/方法说明-七层漏斗.md` | 七层筛选方法的详细解释 |
 | `docs/SOP-人工步骤检查单.md` | 必须由人完成的检查和记录步骤 |
 | `assets/` | README 中使用的作品页面截图 |
