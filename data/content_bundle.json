@@ -1,72 +1,76 @@
 {
-  "status": "AI辅助初稿，尚未用于正式上架",
-  "product": "猫项圈页面样机",
+  "status": "AI 辅助文案初稿，规则校验通过，尚未用于正式上架",
+  "product": "PawRoute 反光防丢猫项圈概念样机",
   "title_candidates": [
-    "Reflective Cat Collar with Detachable AirTag Holder and Safety Release Buckle",
-    "Adjustable Cat Collar with Reflective Strip and AirTag Slot",
-    "Daily-Wear Cat Collar with ID Contact Space and Safety Release Buckle"
+    "PawRoute 反光防丢猫项圈｜可拆 AirTag 固定仓与异常受力释放扣",
+    "日常与夜间寻找都照顾到的反光猫项圈，预留名字电话标识位",
+    "可调织带猫项圈：连续反光区域、安全释放扣和可拆 AirTag 仓"
   ],
   "bullets": [
     {
-      "headline": "AIR-TAG READY HOLDER",
-      "copy": "Designed with a detachable holder slot for a user-supplied Apple AirTag. AirTag is not included.",
-      "evidence_source": "项目营销方案中的防丢场景；AirTag 由用户自行购买"
+      "headline": "可拆 AirTag 固定仓",
+      "copy": "仓体嵌入反光织带，放入后可拆下，不需要额外挂套。AirTag 不包含在包装内。",
+      "evidence_source": "项目营销方案中的防丢场景；AirTag 由用户自购"
     },
     {
-      "headline": "SAFETY RELEASE BUCKLE",
-      "copy": "Designed to release when the collar is caught under abnormal tension. Trigger conditions require physical sample testing.",
-      "evidence_source": "猫项圈安全扣结构方案；具体触发条件待实物测试"
+      "headline": "异常受力释放扣",
+      "copy": "正常佩戴保持锁止，遇到家具或树枝等异常拉扯时设计为脱开。触发条件需通过实物测试确认。",
+      "evidence_source": "猫项圈佩戴安全结构；触发范围待实物测试"
     },
     {
-      "headline": "LOW-LIGHT VISIBILITY",
-      "copy": "Includes a reflective strip intended for low-light visibility. Actual reflective performance requires sample verification.",
-      "evidence_source": "猫项圈日常佩戴安全场景；反光效果待实物测试"
+      "headline": "连续反光织带",
+      "copy": "反光区域沿项圈正面和两侧延伸，用于提高低光环境中的识别机会；不含主动发光元件。",
+      "evidence_source": "夜间可见性需求；实际反射强弱待实物测试"
     },
     {
-      "headline": "IDENTITY CONTACT SPACE",
-      "copy": "Leaves space for a name or contact detail to help identify a lost cat.",
-      "evidence_source": "市场中刻字身份找回需求"
+      "headline": "名字与电话标识位",
+      "copy": "为不熟悉 AirTag 的捡到者预留直接联系方式，名字或电话号码写在醒目位置。",
+      "evidence_source": "市场中身份找回需求"
     },
     {
-      "headline": "DAILY-WEAR STRUCTURE",
-      "copy": "The design focuses on webbing and buckle durability. Pull and cycle test results will be added only after physical testing.",
-      "evidence_source": "评论中的耐用性共同痛点；拉力与循环测试待实物执行"
+      "headline": "把方法写进页面",
+      "copy": "织带拉力、扣具循环、固定仓稳固、反光效果和安全释放触发均预留测试位置，不用泛化词语代替结果。",
+      "evidence_source": "方案中的可复现测试清单；具体数据待打样完成"
     }
   ],
   "aplus_modules": [
     {
-      "module": "耐用结构",
-      "purpose": "展示织带、连接处和扣具结构，并保留实物测试位置",
-      "status": "样机模块，实测数据待补"
+      "module": "夜归场景",
+      "purpose": "说明反光织带在低光环境中的使用理由，同时注明不是主动发光和实际效果待测",
+      "status": "页面样机已呈现"
     },
     {
-      "module": "AirTag 使用场景",
-      "purpose": "说明固定槽如何放置用户自购 AirTag，并说明它不是实时 GPS",
-      "status": "文案与图片脚本已生成"
+      "module": "AirTag 固定仓",
+      "purpose": "说明可拆仓体的位置、使用动作和不外挂的设计意图",
+      "status": "页面样机已呈现；稳固性待测"
     },
     {
-      "module": "身份找回",
-      "purpose": "展示名字或联系电话位置在走失找回中的作用",
-      "status": "样机模块"
+      "module": "异常受力释放",
+      "purpose": "用真实佩戴场景说明释放结构存在的理由和验证边界",
+      "status": "页面样机已呈现；触发范围待测"
     },
     {
-      "module": "佩戴安全",
-      "purpose": "说明安全释放扣和日常佩戴注意事项",
-      "status": "需实物确认触发条件"
+      "module": "身份标识与测试记录",
+      "purpose": "说明名字电话标识位，并把后续实测结果放在可追溯的位置",
+      "status": "页面样机已呈现；测试尚未执行"
     }
   ],
   "faq": [
     {
-      "question": "Does the collar include an AirTag?",
-      "answer": "No. The holder is designed for a user-supplied AirTag."
+      "question": "AirTag 包含在项圈里吗？",
+      "answer": "不包含。项圈只提供可拆固定仓，AirTag 由用户自行购买。"
     },
     {
-      "question": "Is this a real-time GPS tracker?",
-      "answer": "No. AirTag uses Bluetooth and nearby Apple devices to help locate items."
+      "question": "它可以实时看到猫在哪里吗？",
+      "answer": "不能把它理解成实时 GPS。AirTag 通过蓝牙与附近苹果设备协助寻找，适合作为找回线索之一。"
     },
     {
-      "question": "How is durability proven?",
-      "answer": "Concrete test values will be published only after reproducible physical sample testing."
+      "question": "安全释放扣会自己打开吗？",
+      "answer": "正常佩戴时应保持锁止，异常拉力下才设计为释放。具体触发范围必须通过实物测试。"
+    },
+    {
+      "question": "能戴着洗澡或游泳吗？",
+      "answer": "目前没有防水等级测试，不建议游泳或长时间浸泡。"
     }
   ],
   "pending_physical_tests": [
@@ -74,6 +78,6 @@
     "扣具循环测试",
     "安全释放扣触发测试",
     "反光效果测试",
-    "AirTag 固定槽稳固性测试"
+    "AirTag 固定仓稳固性测试"
   ]
 }

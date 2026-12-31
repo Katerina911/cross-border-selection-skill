@@ -3,37 +3,71 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>营销页面 A/B 样机</title>
+  <title>商品详情页概念样机｜两种内容结构对照</title>
   <link rel="stylesheet" href="marketing.css">
 </head>
 <body>
-  <header class="prototype-bar">
-    <div><strong>营销页面 A/B 样机</strong> · 同一商品信息的两种展示方式</div>
-    <a href="../index.html#pages">返回项目工作台</a>
+  <header class="storefront-header">
+    <div class="storefront-inner">
+      <a class="store-logo" href="../index.html">
+        <span class="store-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M20 7c-4 0-7 3-7 7s3 7 7 7 7-3 7-7-3-7-7-7Zm-11 9c3 0 5 2 5 5s-2 5-5 5-5-2-5-5 2-5 5-5Zm22 0c3 0 5 2 5 5s-2 5-5 5-5-2-5-5 2-5 5-5ZM20 23c-5 0-9 3-9 7 0 3 3 5 9 5s9-2 9-5c0-4-4-7-9-7Z"/></svg>
+        </span>
+        <span><strong>PawRoute</strong><small>页面样机</small></span>
+      </a>
+      <nav class="store-nav" aria-label="页面导航">
+        <a href="listing-a.html">打开完整商品页</a>
+        <a href="../index.html#pages">返回展示工作台</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="listing-shell">
+  <div class="prototype-ribbon" data-disclosure="prototype">
+    <span>以下均为概念页面样机，不构成真实商品销售</span>
+    <a href="../downloads/页面内容审计结果.json">查看审计结果</a>
+  </div>
+
+  <main class="store-page comparison-page">
     <section class="section">
-      <h2>两套页面样机</h2>
-      <p class="section-lead">不是 Amazon 正式页面，也不是真实商品。用于把“页面怎么改”具体化，并做规则化内容审计。</p>
-      <div class="proof-grid">
-        <article class="proof-card">
-          <span class="number">方案 A</span>
-          <h3>耐用与防丢结构</h3>
-          <p>突出耐用结构、AirTag 固定槽、身份识别、安全释放扣、测试方法与 FAQ。</p>
-          <p style="margin-top:14px"><a href="listing-a.html"><strong>打开方案 A →</strong></a></p>
+      <span class="section-kicker">商品详情页样机</span>
+      <h1>两种页面结构，用同一款猫项圈做对照</h1>
+      <p class="section-lead">方案 A 把耐用、防丢、佩戴和购买前疑问组织成完整商品页；方案 B 保持普通低价页的常见写法。两页使用相同的概念对象，便于看清内容结构差异。</p>
+
+      <div class="page-options">
+        <article class="page-option primary">
+          <div class="page-option-preview"><img src="assets/hero-cat.svg" alt="方案 A 的猫项圈佩戴效果"></div>
+          <div class="page-option-copy">
+            <span>方案 A · 完整商品页</span>
+            <h2>耐用与防丢并重</h2>
+            <p>首屏购买理由、四张细节图、场景叙事、结构说明、对照表、佩戴步骤、设计规格、常见问题与行动入口完整串联。</p>
+            <a href="listing-a.html">打开商品页 →</a>
+          </div>
         </article>
-        <article class="proof-card">
-          <span class="number">方案 B</span>
-          <h3>普通低价卖点</h3>
-          <p>突出低价、多色、可调节和铃铛，缺少耐用证据与防丢场景。</p>
-          <p style="margin-top:14px"><a href="listing-b.html"><strong>打开方案 B →</strong></a></p>
+
+        <article class="page-option">
+          <div class="page-option-preview"><img src="assets/detail-buckle.svg" alt="方案 A 的安全扣和反光细节"></div>
+          <div class="page-option-copy">
+            <span>方案 A · 内容拆解</span>
+            <h2>先回答买家的具体问题</h2>
+            <p>可以直接跳到“项圈细节”“夜间佩戴”“尺码与佩戴”或“常见问题”，查看每个购买疑虑如何对应页面模块。</p>
+            <a href="listing-a.html#features">查看结构说明 →</a>
+          </div>
         </article>
-        <article class="proof-card pending">
-          <span class="number">审计结果</span>
-          <h3>规则化内容审计</h3>
-          <p>通过脚本比较痛点覆盖、证据密度、决策帮助与合规/无依据宣称。它不等于消费者 A/B 测试。</p>
-          <p style="margin-top:14px"><a href="../downloads/页面内容审计结果.json"><strong>查看审计结果 →</strong></a></p>
+
+        <article class="page-option">
+          <div class="page-option-preview">
+            <svg viewBox="0 0 640 320" aria-hidden="true">
+              <rect width="640" height="320" fill="#eceef1"/>
+              <path d="M95 163c56-97 206-132 333-77 121 53 148 136 82 215" fill="none" stroke="#66778c" stroke-width="55" stroke-linecap="round"/>
+              <circle cx="498" cy="251" r="27" fill="#fff1bd" stroke="#d3a93d" stroke-width="6"/>
+            </svg>
+          </div>
+          <div class="page-option-copy">
+            <span>方案 B · 普通低价页</span>
+            <h2>价格、颜色与基础功能</h2>
+            <p>只写可调节、多色和铃铛，缺少 AirTag、反光、身份标识、佩戴场景和可复现说明。用于显示常规低价页的信息完整度。</p>
+            <a href="listing-b.html">打开对照页 →</a>
+          </div>
         </article>
       </div>
     </section>

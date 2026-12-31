@@ -19,6 +19,7 @@
 | 2026-12-24 | 扩充可运行案例 | 怎样让买家更直观看到工具能处理不同商品 | 建议补充清洁、洗护等不同消耗品 | 团队各取 4 类、每类 20 条公开快照，增加宠物清洁与宠物洗护两组案例；分别得到 Pet wipes 3.90、Dog slow feeder 4.10 | `examples/pet_hygiene_us/`、`examples/pet_care_us/` |
 | 2026-12-24 | 页面样机与内容审计 | 如何把“耐用+防丢”方案变成可打开、可检查的实际产出 | 建议制作两套页面样机，并检查痛点、证据、决策帮助及合规性 | AI 辅助生成标题、五点、增强详情页和 FAQ；未测性能均标为待实物验证；规则审计方案 A 100 分、方案 B 32 分，AI 文案 9 项检查通过 | `docs/marketing/`、`reports/05_页面样机与内容审计结果.md`、`reports/06_AI辅助内容与校验结果.md` |
 | 2026-12-24 | 整理交付文件 | 报告、PPT、代码和展示页应如何组织 | 建议用 README 做统一入口，并补充展示页和交付核对表 | 团队采用并逐项检查，删除无法回到证据的夸张表述 | `README.md`、`docs/index.html` |
+| 2026-12-31 | 重做商品详情页样机 | 页面像内部方案说明，缺少商品细节，阅读后不愿继续了解 | 建议改成真实商品页结构，补足图片、场景、规格、佩戴和 FAQ，同时保留概念样机与未测边界 | 团队确定暖色电商视觉；加入 5 张原创概念图和商品页交互；重写 A/B 页面与中文内容包；审计仍为 A 100、B 32，AI 文案 9/9 通过 | `docs/marketing/listing-a.html`、`docs/marketing/listing-b.html`、`docs/marketing/assets/`、`docs/marketing/marketing.js`、`data/content_bundle.json` |
 
 ## 记录说明
 

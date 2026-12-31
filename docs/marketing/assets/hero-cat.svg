@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" role="img" aria-labelledby="title desc">
+  <title id="title">佩戴反光防丢猫项圈的猫</title>
+  <desc id="desc">一只灰白猫坐在暖色室内，佩戴深绿色反光项圈，项圈上有可拆 AirTag 固定仓。</desc>
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6efe4"/>
+      <stop offset=".55" stop-color="#e8dfd0"/>
+      <stop offset="1" stop-color="#c9d7cf"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff9e6" stop-opacity=".98"/>
+      <stop offset="1" stop-color="#f5dfb7" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="furLight" x1=".18" y1="0" x2=".82" y2="1">
+      <stop offset="0" stop-color="#f8f3e8"/>
+      <stop offset=".58" stop-color="#ddd6c9"/>
+      <stop offset="1" stop-color="#b7b3aa"/>
+    </linearGradient>
+    <linearGradient id="furDark" x1=".15" y1="0" x2=".85" y2="1">
+      <stop offset="0" stop-color="#6c655e"/>
+      <stop offset=".58" stop-color="#494540"/>
+      <stop offset="1" stop-color="#2e302f"/>
+    </linearGradient>
+    <linearGradient id="nose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d99c8f"/>
+      <stop offset="1" stop-color="#b76f69"/>
+    </linearGradient>
+    <linearGradient id="collar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#357f72"/>
+      <stop offset=".48" stop-color="#1d5d55"/>
+      <stop offset="1" stop-color="#123f3b"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fbfc"/>
+      <stop offset=".42" stop-color="#cbd7dc"/>
+      <stop offset="1" stop-color="#8fa0a8"/>
+    </linearGradient>
+    <filter id="floorShadow" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="2" seed="8"/>
+      <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .07 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <clipPath id="canvas">
+      <rect width="900" height="760" rx="34"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#canvas)">
+    <rect width="900" height="760" fill="url(#room)"/>
+    <path d="M0 0h310l415 760H0z" fill="url(#sun)"/>
+    <path d="M90 0l92 0 407 760H488z" fill="#fff" opacity=".14"/>
+    <path d="M680 0h220v760H548z" fill="#1f5b52" opacity=".06"/>
+
+    <g opacity=".62">
+      <path d="M76 163c-28-51-22-103 16-147 28 47 34 92-16 147z" fill="#52776a"/>
+      <path d="M90 169C55 122 42 72 61 17c40 44 55 91 29 152z" fill="#345f53"/>
+      <path d="M107 171c-4-61 16-105 63-132 4 57-14 104-63 132z" fill="#769184"/>
+      <path d="M77 190c-38 5-68-7-88-38 39-7 67 4 88 38z" fill="#2f5a4e"/>
+      <rect x="78" y="171" width="17" height="178" rx="8" fill="#e1d3bd"/>
+      <path d="M60 344h54l13 81H47z" fill="#b9876e"/>
+      <path d="M65 343h44v39c0 20-44 20-44 0z" fill="#7a5045"/>
+    </g>
+
+    <ellipse cx="485" cy="708" rx="280" ry="62" fill="#73827b" opacity=".32" filter="url(#floorShadow)"/>
+    <path d="M261 628c70-55 145-77 224-77s166 23 235 77l54 132H195z" fill="#a7a39b" opacity=".38"/>
+
+    <g>
+      <path d="M300 421c-30 74-30 153 9 239 15 35 40 49 89 55 70 8 155 6 217-10 31-8 45-28 41-59-16-115-47-199-102-246z"
+            fill="url(#furDark)"/>
+      <path d="M406 457c-34 46-52 112-43 196 7 64 40 101 94 109 58 8 119-12 153-47 25-25 40-62 37-105-5-71-42-139-108-180z"
+            fill="url(#furLight)"/>
+      <path d="M445 48c-46 11-77 38-98 80-17 35-27 81-22 126 6 57 45 104 105 121 66 19 141-6 181-57 30-39 40-93 29-147-12-60-50-108-103-126-29-9-61-8-92 3z"
+            fill="url(#furLight)"/>
+      <path d="M351 93c-33-29-62-57-74-83 39-1 86 17 119 53z" fill="#4d4944"/>
+      <path d="M646 103c27-31 55-59 81-83-2 40-18 80-48 116z" fill="#4d4944"/>
+      <path d="M303 47c33 4 66 25 87 56l-53-3z" fill="#d9a99d"/>
+      <path d="M711 54c-35 10-67 33-82 60l51-7z" fill="#d9a99d"/>
+      <path d="M379 66c19 8 39 28 43 56-27 7-55 10-84 8 4-28 18-51 41-64z"
+            fill="url(#furDark)" opacity=".92"/>
+      <path d="M524 61c46-14 96-5 133 23-17 36-47 56-91 59-13-4-25-22-42-82z"
+            fill="url(#furDark)" opacity=".94"/>
+      <path d="M398 205c15-20 43-21 58-2 5 7 0 14-8 16-17 5-34 4-49-3-6-3-7-7-1-11z"
+            fill="#263c36"/>
+      <path d="M526 208c17-18 44-18 58 2 7 4 5 8-1 11-16 7-33 7-49 2-8-2-13-8-8-15z"
+            fill="#263c36"/>
+      <path d="M430 200c4-9 16-9 22 0-3 12-18 13-22 0z" fill="#dceba6"/>
+      <path d="M554 201c6-10 18-9 22 1-5 12-19 11-22-1z" fill="#dceba6"/>
+      <ellipse cx="441" cy="199" rx="3.2" ry="8.2" fill="#15211f"/>
+      <ellipse cx="565" cy="200" rx="3.2" ry="8.2" fill="#15211f"/>
+      <path d="M483 260c3-15 14-25 27-25 15 0 27 10 30 25-4 12-16 20-29 20s-24-8-28-20z"
+            fill="url(#nose)"/>
+      <path d="M510 281c-10 19-27 27-46 22m46-22c10 18 26 27 45 21" fill="none" stroke="#766862"
+            stroke-width="5" stroke-linecap="round"/>
+      <path d="M476 257c-14-5-26-7-39-4m104 4c15-5 28-7 41-4" fill="none" stroke="#8c7d74"
+            stroke-width="3.7" stroke-linecap="round"/>
+      <g stroke="#857970" stroke-width="2.8" stroke-linecap="round" opacity=".8">
+        <path d="M449 260C392 246 342 247 293 258"/>
+        <path d="M450 271c-55 7-109 9-166 2"/>
+        <path d="M452 283c-50 17-99 24-145 26"/>
+        <path d="M568 260c56-14 107-13 155-2"/>
+        <path d="M567 272c56 7 111 8 169 1"/>
+        <path d="M565 284c50 17 99 23 145 25"/>
+      </g>
+      <g fill="#827d76" opacity=".2">
+        <circle cx="358" cy="230" r="2.2"/><circle cx="372" cy="244" r="1.6"/>
+        <circle cx="340" cy="245" r="1.8"/><circle cx="619" cy="237" r="2.1"/>
+        <circle cx="635" cy="253" r="1.6"/><circle cx="606" cy="252" r="1.4"/>
+        <circle cx="457" cy="164" r="1.8"/><circle cx="478" cy="156" r="1.5"/>
+      </g>
+
+      <path d="M321 363c101 51 219 59 343 13l8 36c-123 48-242 39-349-15z"
+            fill="#102f2c" opacity=".2" filter="url(#soft)"/>
+      <path d="M318 337c108 54 233 57 350 8l-8 49c-116 43-227 37-338-11z"
+            fill="url(#collar)" stroke="#0e3a36" stroke-width="5"/>
+      <path d="M338 348c94 40 199 43 301 9" fill="none" stroke="#a9c5c0" stroke-width="11"
+            stroke-dasharray="32 18" opacity=".88"/>
+      <path d="M353 352c85 32 177 36 268 11" fill="none" stroke="#e9f3f1" stroke-width="2.5"
+            stroke-dasharray="15 31" opacity=".86"/>
+
+      <g transform="translate(430 380) rotate(3)">
+        <rect x="-8" y="8" width="117" height="78" rx="20" fill="#0c2927" opacity=".25" filter="url(#soft)"/>
+        <rect width="111" height="76" rx="20" fill="#f5f7f4" stroke="#94a8a3" stroke-width="4"/>
+        <rect x="13" y="12" width="85" height="52" rx="14" fill="#dce5e2" stroke="#8da19b" stroke-width="2.5"/>
+        <circle cx="55.5" cy="38" r="16" fill="#fff" stroke="#c1ccc9" stroke-width="2"/>
+        <circle cx="55.5" cy="38" r="5" fill="#b8c4c1"/>
+        <path d="M109 27h5v23h-5z" fill="#78928c"/>
+      </g>
+
+      <g transform="translate(604 343) rotate(12)">
+        <rect width="62" height="35" rx="11" fill="url(#metal)" stroke="#70838a" stroke-width="3"/>
+        <rect x="9" y="8" width="44" height="19" rx="7" fill="#aebcc0" stroke="#758990" stroke-width="2"/>
+        <circle cx="55" cy="17.5" r="15" fill="#eef4f5" stroke="#798c92" stroke-width="3"/>
+        <path d="M47 18h16" stroke="#db6846" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+
+      <g transform="translate(337 329) rotate(-19)">
+        <rect x="-5" y="-5" width="63" height="31" rx="9" fill="#f5f3e9" stroke="#8d9994" stroke-width="2.5"/>
+        <path d="M8 10h35M8 17h26" stroke="#64736f" stroke-width="2.3" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <rect width="900" height="760" filter="url(#grain)" opacity=".32"/>
+  </g>
+</svg>

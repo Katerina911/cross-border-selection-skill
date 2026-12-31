@@ -48,7 +48,7 @@ def audit(bundle):
         "没有禁用词": not banned_hits,
         "没有未测试的具体性能数字": not numeric_tokens,
         "没有把 AirTag 写成实时 GPS": "real-time gps tracker" not in claim_text and not unsupported_claim_terms,
-        "明确 AirTag 不包含": "not included" in low,
+        "明确 AirTag 不包含": ("not included" in low or "不包含" in low),
         "实测结果待补": len(bundle.get("pending_physical_tests", [])) >= 5,
     }
     passed = sum(1 for value in checks.values() if value)
@@ -80,10 +80,10 @@ def write_report(bundle, result):
 
 在使用 AI 辅助工具、并参考课程 `content_generate.py` 的三层校验思路后，本项目实际生成了：
 
-- 3 个英文标题候选；
+- 3 个中文标题候选；
 - 5 条“利益短语 + 证据说明”五点描述；
 - 4 个增强详情页模块脚本；
-- 3 个常见问题；
+- 4 个常见问题；
 - 5 个必须在实物打样后补齐的测试项目。
 
 这些内容保存在 `data/content_bundle.json`，并与页面样机 `docs/marketing/listing-a.html` 保持一致。

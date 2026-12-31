@@ -37,7 +37,7 @@
       "prototype_disclosure": true,
       "compliance_score": 20,
       "total_score": 100.0,
-      "text_chars": 1170
+      "text_chars": 2607
     },
     "方案 B：普通低价": {
       "file": "docs/marketing/listing-b.html",
@@ -57,7 +57,7 @@
       "prototype_disclosure": true,
       "compliance_score": 12,
       "total_score": 32.0,
-      "text_chars": 309
+      "text_chars": 370
     }
   }
 }

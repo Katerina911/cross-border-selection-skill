@@ -3,193 +3,343 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>方案 A · 耐用与防丢页面样机</title>
+  <title>PawRoute 反光防丢猫项圈｜商品详情页样机</title>
   <link rel="stylesheet" href="marketing.css">
 </head>
-<body>
-  <header class="prototype-bar" data-disclosure="prototype">
-    <div><strong>方案 A</strong> · 耐用与防丢页面样机</div>
-    <a href="index.html">返回方案对比</a>
+<body class="shop-body">
+  <header class="storefront-header">
+    <div class="storefront-inner">
+      <a class="store-logo" href="index.html" aria-label="PawRoute 概念商店首页">
+        <span class="store-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M20 7c-4 0-7 3-7 7s3 7 7 7 7-3 7-7-3-7-7-7Zm-11 9c3 0 5 2 5 5s-2 5-5 5-5-2-5-5 2-5 5-5Zm22 0c3 0 5 2 5 5s-2 5-5 5-5-2-5-5 2-5 5-5ZM20 23c-5 0-9 3-9 7 0 3 3 5 9 5s9-2 9-5c0-4-4-7-9-7Z"/></svg>
+        </span>
+        <span><strong>PawRoute</strong><small>日常出行用品</small></span>
+      </a>
+      <nav class="store-nav" aria-label="商品分类">
+        <a href="#features">项圈细节</a>
+        <a href="#night">夜间佩戴</a>
+        <a href="#fit">尺码与佩戴</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="store-actions" aria-label="商店功能区">
+        <span class="search-pill"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>搜索</span>
+        <span class="bag-icon" aria-label="购物袋"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 9V7a3 3 0 0 1 6 0v2"/></svg></span>
+      </div>
+    </div>
   </header>
 
-  <main class="listing-shell">
-    <section class="product-hero">
-      <div class="product-gallery" aria-label="猫项圈概念示意图">
-        <svg viewBox="0 0 640 420" role="img" aria-label="带安全释放扣、反光条和 AirTag 固定槽的猫项圈示意图">
-          <defs>
-            <linearGradient id="bandA" x1="0" x2="1">
-              <stop offset="0" stop-color="#1f6c67"/>
-              <stop offset="0.62" stop-color="#2d8a82"/>
-              <stop offset="1" stop-color="#19534f"/>
-            </linearGradient>
-            <filter id="shadowA" x="-20%" y="-20%" width="140%" height="150%">
-              <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#18314c" flood-opacity=".2"/>
-            </filter>
-          </defs>
-          <ellipse cx="320" cy="360" rx="220" ry="24" fill="#d8e1e9"/>
-          <path d="M106 160 C145 68, 295 42, 405 75 C505 105, 555 178, 504 251 C458 317, 299 331, 189 281 C124 252, 82 215, 106 160 Z"
-                fill="none" stroke="url(#bandA)" stroke-width="46" stroke-linecap="round" filter="url(#shadowA)"/>
-          <path d="M124 159 C170 87, 297 65, 394 92 C474 115, 519 176, 481 231 C442 287, 301 301, 207 261 C152 237, 104 207, 124 159 Z"
-                fill="none" stroke="#c6d7da" stroke-width="6" stroke-dasharray="24 12"/>
-          <g transform="translate(330 92) rotate(9)">
-            <rect x="0" y="0" width="112" height="78" rx="18" fill="#f7fafb" stroke="#b7c4d2" stroke-width="3"/>
-            <rect x="15" y="14" width="82" height="50" rx="13" fill="#e7edf3" stroke="#9caebe" stroke-width="2"/>
-            <circle cx="56" cy="39" r="15" fill="#fff" stroke="#a9b7c5" stroke-width="2"/>
-            <text x="56" y="44" text-anchor="middle" font-size="13" font-family="Arial" fill="#526274">AirTag</text>
-          </g>
-          <g transform="translate(132 156) rotate(-28)">
-            <rect x="0" y="-17" width="92" height="34" rx="12" fill="#eef2f6" stroke="#798b9d" stroke-width="3"/>
-            <rect x="15" y="-9" width="58" height="18" rx="7" fill="#cfd9e2"/>
-            <circle cx="86" cy="0" r="18" fill="#f8fafc" stroke="#798b9d" stroke-width="3"/>
-          </g>
-          <g transform="translate(414 236) rotate(28)">
-            <circle cx="0" cy="0" r="17" fill="#fff7d6" stroke="#d9b953" stroke-width="4"/>
-            <circle cx="0" cy="3" r="8" fill="#35465a"/>
-          </g>
-          <text x="320" y="394" text-anchor="middle" font-size="15" font-family="Microsoft YaHei" fill="#65758a">
-            概念示意，不代表最终实物细节
-          </text>
-        </svg>
-      </div>
+  <div class="prototype-ribbon" data-disclosure="prototype">
+    <span>商品详情页概念样机 · 页面用于展示设计思路，不产生真实订单</span>
+    <a href="index.html">查看对照页面</a>
+  </div>
 
-      <div class="product-info">
-        <span class="product-kicker">页面样机 · 猫项圈</span>
-        <h1>反光防丢猫项圈<br>带 AirTag 固定槽与安全释放扣</h1>
-        <p class="lead">适合需要日常佩戴、身份识别和走失找回的猫咪家庭。页面围绕“耐用结构”和“防丢场景”组织信息。</p>
-        <div class="feature-chips">
-          <span>可拆 AirTag 固定槽</span>
-          <span>安全释放扣</span>
-          <span>反光织带</span>
-          <span>可身份标识</span>
+  <main class="store-page">
+    <nav class="breadcrumb" aria-label="面包屑导航">
+      <a href="index.html">PawRoute</a><span>/</span><span>猫用品</span><span>/</span><strong>反光防丢猫项圈</strong>
+    </nav>
+
+    <section class="buy-box">
+      <div class="product-gallery-wrap">
+        <div class="gallery-stage">
+          <div class="gallery-slide active" data-slide="0">
+            <img src="assets/hero-cat.svg" alt="灰白猫佩戴深绿色反光防丢猫项圈">
+          </div>
+          <div class="gallery-slide" data-slide="1">
+            <img src="assets/flatlay.svg" alt="猫项圈、AirTag 固定仓、安全释放扣与身份标识平铺细节">
+          </div>
+          <div class="gallery-slide" data-slide="2">
+            <img src="assets/detail-tag.svg" alt="AirTag 固定仓与反光织带特写">
+          </div>
+          <div class="gallery-slide" data-slide="3">
+            <img src="assets/detail-buckle.svg" alt="安全释放扣、反光条与名字电话标识位特写">
+          </div>
+          <span class="gallery-badge">概念设计</span>
         </div>
-        <div class="price-row">
-          <strong>$15.49</strong>
-          <span>方案测算切入价，非正式上架承诺</span>
+        <div class="gallery-thumbnails" aria-label="商品图片">
+          <button class="gallery-thumb active" type="button" data-gallery-thumb="0" aria-label="查看佩戴效果" aria-pressed="true">
+            <img src="assets/hero-cat.svg" alt="">
+          </button>
+          <button class="gallery-thumb" type="button" data-gallery-thumb="1" aria-label="查看套件平铺" aria-pressed="false">
+            <img src="assets/flatlay.svg" alt="">
+          </button>
+          <button class="gallery-thumb" type="button" data-gallery-thumb="2" aria-label="查看 AirTag 固定仓" aria-pressed="false">
+            <img src="assets/detail-tag.svg" alt="">
+          </button>
+          <button class="gallery-thumb" type="button" data-gallery-thumb="3" aria-label="查看安全扣和反光细节" aria-pressed="false">
+            <img src="assets/detail-buckle.svg" alt="">
+          </button>
         </div>
-        <button class="prototype-cta" type="button" data-decision="cta">加入购物车（页面样机，不可购买）</button>
+      </div>
+
+      <div class="buy-panel">
+        <div class="brand-line"><span>PAWROUTE</span><span class="new-tag">概念新品</span></div>
+        <h1>反光防丢猫项圈</h1>
+        <p class="product-subtitle">可拆 AirTag 仓 · 反光织带 · 异常受力释放扣 · 名字电话标识位</p>
+        <p class="hero-copy">把“走丢后怎么办”提前放进日常佩戴里。白天轻装出门，夜里多一处反光，意外卡住时多一道释放结构。</p>
+
+        <ul class="hero-benefits">
+          <li><span>01</span><div><strong>AirTag 不再挂在项圈外</strong><small>独立可拆仓体嵌入织带，不需要额外挂套。</small></div></li>
+          <li><span>02</span><div><strong>车灯扫过时，多一条亮带</strong><small>反光区域沿织带连续排布，兼顾日常与夜间识别。</small></div></li>
+          <li><span>03</span><div><strong>卡在家具或树枝上，先脱开</strong><small>异常拉力下释放，正常佩戴时保持锁止。</small></div></li>
+          <li><span>04</span><div><strong>有人捡到，不用先猜它是谁</strong><small>预留名字或联系电话书写区，少一步沟通。</small></div></li>
+        </ul>
+
+        <div class="price-block">
+          <div class="price-line"><strong>US$15.49</strong><span>概念页面测算价</span></div>
+          <p>AirTag 需另行购买，不随项圈附带。</p>
+        </div>
+
+        <div class="option-row">
+          <div>
+            <span class="option-label">颜色</span>
+            <strong data-color-label>深松绿</strong>
+          </div>
+          <div class="swatches" aria-label="选择颜色">
+            <button class="color-swatch active" type="button" data-color="深松绿" aria-label="深松绿" aria-pressed="true" style="--swatch:#1d655b"></button>
+            <button class="color-swatch" type="button" data-color="陶土橙" aria-label="陶土橙" aria-pressed="false" style="--swatch:#c96f49"></button>
+            <button class="color-swatch" type="button" data-color="雾灰" aria-label="雾灰" aria-pressed="false" style="--swatch:#77888a"></button>
+            <button class="color-swatch" type="button" data-color="暖沙" aria-label="暖沙" aria-pressed="false" style="--swatch:#c6ad86"></button>
+          </div>
+        </div>
+
+        <div class="purchase-actions" data-decision="cta">
+          <button class="primary-button" type="button" data-demo-action>加入购物袋</button>
+          <button class="icon-button" type="button" data-demo-action aria-label="收藏商品">
+            <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.1-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.9-7 10-7 10Z"/></svg>
+          </button>
+        </div>
+        <p class="demo-note">点击按钮只会显示样机提示，不会提交订单。</p>
+
+        <div class="buy-facts">
+          <div><svg viewBox="0 0 24 24"><path d="M7 11V8a5 5 0 0 1 10 0v3"/><rect x="4" y="11" width="16" height="10" rx="3"/></svg><span><strong>不含 AirTag</strong><small>页面对应自购定位器</small></span></div>
+          <div><svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-12A7 7 0 0 0 5 9c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.2"/></svg><span><strong>不是实时 GPS</strong><small>蓝牙协助寻找</small></span></div>
+          <div><svg viewBox="0 0 24 24"><path d="M5 12.5 9.2 17 19 7"/></svg><span><strong>结构可追溯</strong><small>打样后补充实测</small></span></div>
+        </div>
       </div>
     </section>
 
-    <section class="section" data-decision="proof-grid">
-      <h2>耐用与防丢，如何被看见</h2>
-      <p class="section-lead">把此前只在文字方案中的内容，转成页面用户可以看到的证据结构。</p>
-      <div class="proof-grid">
-        <article class="proof-card" data-proof="webbing" data-pain="durability">
-          <span class="number">01</span>
-          <h3>织带与连接处</h3>
-          <p>说明织带材质、宽度和连接方式。具体拉力数值需在实物打样后按统一方法测试并记录。</p>
-        </article>
-        <article class="proof-card" data-proof="buckle" data-pain="durability">
-          <span class="number">02</span>
-          <h3>安全释放扣</h3>
-          <p>解释受力后的释放机制，以及卡扣在正常佩戴时的固定方式；不以口头描述替代实物测试。</p>
-        </article>
-        <article class="proof-card" data-proof="airtag_slot" data-pain="anti-loss">
-          <span class="number">03</span>
-          <h3>AirTag 固定槽</h3>
-          <p>展示可拆装固定槽与项圈结构，不包含 AirTag 本体。提示用户使用自购的苹果 AirTag。</p>
-        </article>
-        <article class="proof-card" data-proof="reflective" data-pain="anti-loss">
-          <span class="number">04</span>
-          <h3>反光织带</h3>
-          <p>展示夜间户外场景下的可见性。产品是否有实际反光效果，需要以实物照片和测试为准。</p>
-        </article>
-        <article class="proof-card" data-proof="identity" data-pain="anti-loss">
-          <span class="number">05</span>
-          <h3>身份标识位置</h3>
-          <p>预留名字或联系电话位置，帮助识别走失宠物；不把身份牌当成 AirTag 的替代品。</p>
-        </article>
-        <article class="proof-card pending" data-proof="test_method" data-pain="durability">
-          <span class="number">06</span>
-          <h3>可复现实测方法</h3>
-          <p>实物样品完成后补充拉力、扣具循环和固定槽稳固性的测试方法、次数、照片与记录。</p>
-        </article>
-      </div>
-      <p class="sample-note">当前是页面结构与文案样机，不是已上架商品，也没有虚构拉力、续航或认证数据。</p>
+    <section class="benefit-rail" aria-label="核心结构">
+      <article><span class="rail-icon"><svg viewBox="0 0 32 32"><rect x="5" y="6" width="22" height="20" rx="7"/><circle cx="16" cy="16" r="5"/></svg></span><div><strong>AirTag 固定仓</strong><small>嵌在项圈里，不外挂</small></div></article>
+      <article><span class="rail-icon"><svg viewBox="0 0 32 32"><path d="M5 16h22M10 10l-5 6 5 6m12-12 5 6-5 6"/></svg></span><div><strong>安全释放扣</strong><small>异常拉力下释放</small></div></article>
+      <article><span class="rail-icon"><svg viewBox="0 0 32 32"><path d="m17 4-9 13h7l-1 11 10-14h-7z"/></svg></span><div><strong>连续反光带</strong><small>低光下更容易被看见</small></div></article>
+      <article><span class="rail-icon"><svg viewBox="0 0 32 32"><path d="M7 9h18v14H7zM10 14h12M10 18h8"/></svg></span><div><strong>身份标识位</strong><small>名字、联系电话随手写</small></div></article>
     </section>
 
-    <section class="section" data-decision="scenario">
-      <h2>三个使用场景</h2>
-      <p class="section-lead">用具体场景说明“耐用 + 防丢”对买家意味着什么。</p>
-      <div class="proof-grid">
-        <article class="proof-card">
-          <span class="number">场景 01</span>
-          <h3>日常佩戴</h3>
-          <p>关注卡扣固定、项圈轻量和安全释放，减少长时间佩戴时对猫咪的干扰。</p>
-        </article>
-        <article class="proof-card">
-          <span class="number">场景 02</span>
-          <h3>夜间外出</h3>
-          <p>通过反光区域提高低照度环境下的可见性，具体效果以实物测试为准。</p>
-        </article>
-        <article class="proof-card">
-          <span class="number">场景 03</span>
-          <h3>走失寻找</h3>
-          <p>用户自行放入 AirTag，并通过身份标识提供联系方式；页面不承诺实时 GPS 定位。</p>
-        </article>
+    <section class="editorial-story dark-story" id="night">
+      <div class="story-image">
+        <img src="assets/night-walk.svg" alt="夜间佩戴项圈的猫，项圈上的反光区域形成亮带">
+      </div>
+      <div class="story-copy">
+        <span class="story-index">01 / 夜归</span>
+        <h2>天黑以后，<br>先让它被看见。</h2>
+        <p>清晨和傍晚总是更容易走散。反光区域沿项圈正面和两侧连续排布，遇到车灯、手电或路灯侧照时会形成更清晰的亮带。</p>
+        <ul>
+          <li>不是印在表面的装饰线，而是独立反光织带区域</li>
+          <li>深绿色底色，白天也不显得像一条“工具项圈”</li>
+          <li>实际反光强度、可视距离会在实物打样后测试</li>
+        </ul>
       </div>
     </section>
 
-    <section class="section" data-decision="comparison">
-      <h2>与普通展示方式相比，信息更完整</h2>
-      <table class="compare-table">
-        <thead>
-          <tr>
-            <th>比较项</th>
-            <th>普通页面</th>
-            <th>本方案页面</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>核心卖点</td>
-            <td>可调节、带铃铛、多色</td>
-            <td class="better">耐用结构 + 防丢场景</td>
-          </tr>
-          <tr>
-            <td>证据结构</td>
-            <td>参数罗列</td>
-            <td class="better">按问题给出证据与测试方法</td>
-          </tr>
-          <tr>
-            <td>AirTag 说明</td>
-            <td>没有</td>
-            <td class="better">明确固定槽、使用方式和边界</td>
-          </tr>
-          <tr>
-            <td>实物测试</td>
-            <td>未说明</td>
-            <td class="better">预留可复现测试与证据位置</td>
-          </tr>
-        </tbody>
-      </table>
+    <section class="feature-section" id="features" data-decision="proof-grid">
+      <div class="section-heading">
+        <span class="section-kicker">看得见的结构</span>
+        <h2>每个卖点，都对应一个真实动作</h2>
+        <p>不是把功能名称堆在一起，而是回答：它具体放在哪、怎么用、遇到什么问题时会派上用场。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card wide" data-proof="airtag_slot" data-pain="anti-loss">
+          <div class="feature-art"><img src="assets/detail-tag.svg" alt="可拆 AirTag 固定仓特写"></div>
+          <div class="feature-copy">
+            <span>防丢结构</span>
+            <h3>AirTag 放得下，也不外挂</h3>
+            <p>仓体不直接连在织带上，而是一个可以单独拆下的按扣式结构。放入用户自购的 AirTag 后合上，轮廓与项圈基本齐平，减少额外挂套带来的晃动。</p>
+            <small>AirTag 不包含；固定稳固性需在实物样品上验证。</small>
+          </div>
+        </article>
+
+        <article class="feature-card" data-proof="buckle" data-pain="durability">
+          <div class="mini-art teal-art">
+            <svg viewBox="0 0 360 210" aria-hidden="true">
+              <rect x="27" y="74" width="117" height="62" rx="19" fill="#e8efed" stroke="#687d79" stroke-width="6"/>
+              <rect x="50" y="92" width="72" height="26" rx="11" fill="#aebdbb"/>
+              <circle cx="213" cy="105" r="62" fill="#f7faf8" stroke="#627772" stroke-width="9"/>
+              <circle cx="213" cy="105" r="37" fill="#b4c3c0" stroke="#758985" stroke-width="6"/>
+              <path d="M174 105h78" stroke="#d96c46" stroke-width="8" stroke-linecap="round"/>
+              <path d="M0 105h28m234 0h99" stroke="#215e56" stroke-width="74"/>
+            </svg>
+          </div>
+          <div class="feature-copy">
+            <span>佩戴安全</span>
+            <h3>卡住时，给猫一条退路</h3>
+            <p>安全释放扣在正常佩戴时保持锁止，遇到家具、树枝等异常拉扯时设计为脱开，减少被持续困住的可能。</p>
+            <small>释放触发条件与扣具循环寿命将在打样后实测。</small>
+          </div>
+        </article>
+
+        <article class="feature-card" data-proof="reflective" data-pain="anti-loss">
+          <div class="mini-art night-art">
+            <svg viewBox="0 0 360 210" aria-hidden="true">
+              <rect width="360" height="210" fill="#163b3c"/>
+              <path d="M0 155c77-49 145-45 207-5 61 40 111 38 153 4v56H0z" fill="#274c4a"/>
+              <path d="M25 113c82-35 227-35 310 0" fill="none" stroke="#1f7065" stroke-width="35" stroke-linecap="round"/>
+              <path d="M35 112c78-30 211-30 289 0" fill="none" stroke="#eafff9" stroke-width="11" stroke-dasharray="29 13"/>
+              <ellipse cx="180" cy="112" rx="180" ry="55" fill="#d8fff6" opacity=".09"/>
+            </svg>
+          </div>
+          <div class="feature-copy">
+            <span>低光识别</span>
+            <h3>一条连续的亮带</h3>
+            <p>反光区域沿织带正面与侧面延伸。车灯或手电从侧面扫过时，不必正好照到 AirTag 或小铃铛，也能捕捉到亮点。</p>
+            <small>不含主动发光元件；实际亮度以打样测试为准。</small>
+          </div>
+        </article>
+
+        <article class="feature-card" data-proof="identity" data-pain="anti-loss">
+          <div class="mini-art id-art">
+            <svg viewBox="0 0 360 210" aria-hidden="true">
+              <rect width="360" height="210" fill="#ebe4d7"/>
+              <rect x="47" y="58" width="266" height="94" rx="26" fill="#faf8f0" stroke="#7a8984" stroke-width="7"/>
+              <rect x="70" y="77" width="220" height="55" rx="17" fill="#e9e5d9" stroke="#aab0aa" stroke-width="3"/>
+              <text x="180" y="111" text-anchor="middle" font-size="20" font-family="Arial" font-weight="700" fill="#55645f">MISO · 555 0186</text>
+            </svg>
+          </div>
+          <div class="feature-copy">
+            <span>身份找回</span>
+            <h3>捡到它的人，直接联系你</h3>
+            <p>名字或联系电话写在醒目的内侧标识区。有人捡到时不用先研究 AirTag，也不用把猫送到店里有办法扫描。</p>
+            <small>不包含刻字服务；书写区最终位置与耐擦性以实物为准。</small>
+          </div>
+        </article>
+
+        <article class="feature-card wide" data-proof="webbing" data-pain="durability">
+          <div class="feature-art light-art">
+            <img src="assets/flatlay.svg" alt="反光织带、扣具、AirTag 固定仓平铺展示">
+          </div>
+          <div class="feature-copy">
+            <span>耐用与测试</span>
+            <h3>能测的地方，就用测试说话</h3>
+            <p>实物打样后，页面会补充四项可复现记录：织带拉力、扣具循环、AirTag 仓稳固性和安全扣触发范围。页面只写方法与结果，不用“超耐用”代替证据。</p>
+            <div class="test-list" data-proof="test_method"><span>织带拉力</span><span>扣具循环</span><span>固定仓稳固</span><span>反光效果</span></div>
+            <small>以上测试尚未执行；当前不填写具体寿命或拉力数值。</small>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section class="section" data-decision="faq">
-      <h2>常见问题</h2>
-      <div class="faq-list">
-        <article class="faq-item">
-          <h3>AirTag 包含在商品里吗？</h3>
-          <p>不包含。页面样机中描述的是可放置用户自购 AirTag 的固定槽。</p>
-        </article>
-        <article class="faq-item">
-          <h3>这是实时 GPS 定位吗？</h3>
-          <p>不是。AirTag 利用蓝牙和苹果设备网络协助寻找，不是实时 GPS。</p>
-        </article>
-        <article class="faq-item">
-          <h3>耐用性怎么证明？</h3>
-          <p>页面只展示可复现测试；具体测试结果需等待实物打样，未测之前不写具体性能数字。</p>
-        </article>
-        <article class="faq-item">
-          <h3>安全释放扣有什么作用？</h3>
-          <p>在项圈受到异常拉扯时释放，降低猫咪被卡住的风险；实际触发条件需通过实物测试确认。</p>
-        </article>
+    <section class="compare-section" data-decision="comparison">
+      <div class="section-heading compact">
+        <span class="section-kicker">购买前对照</span>
+        <h2>同样写着“可调”，差别藏在细节里</h2>
+      </div>
+      <div class="compare-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr><th>买家真正会遇到的时刻</th><th>普通猫项圈</th><th>PawRoute 概念设计</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>定位器在项圈外面晃</td><td>需要另买挂套</td><td class="better">有可拆内置仓，AirTag 不外挂</td></tr>
+            <tr><td>猫钻到床底或卡在椅角</td><td>通常只有固定插扣</td><td class="better">增加异常受力释放扣</td></tr>
+            <tr><td>天色暗、车灯从侧面照过</td><td>多为装饰色带</td><td class="better">连续反光织带区域</td></tr>
+            <tr><td>被人捡到但不会用 AirTag</td><td>需要扫码或联系平台</td><td class="better">名字与电话直接可见</td></tr>
+            <tr><td>用了多久、会不会松</td><td>只写“耐用材料”</td><td class="better">公布测试方法与打样记录</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="fit-section" id="fit" data-decision="scenario">
+      <div class="fit-copy">
+        <span class="section-kicker">第一次佩戴</span>
+        <h2>三步，把项圈调到合适的位置</h2>
+        <p>设计适用颈围为 20–30 cm，织带宽度 1.5 cm。正式打样后会根据实物重量和扣具位置复核。</p>
+        <ol class="wear-steps">
+          <li>
+            <span>01</span>
+            <div><strong>留出两根手指的空间</strong><p>戴好后在项圈与颈部之间留两根手指，不勒紧，也不松到可以从头部直接脱出。</p></div>
+          </li>
+          <li>
+            <span>02</span>
+            <div><strong>把 AirTag 放进仓里并确认合上</strong><p>AirTag 由用户自备。合上后轻拉固定仓，确认卡合；不需要再加外挂套。</p></div>
+          </li>
+          <li>
+            <span>03</span>
+            <div><strong>写上名字和联系电话</strong><p>信息朝外可见的位置最方便。AirTag 用来协助寻找，标识位用来让陌生人直接联系。</p></div>
+          </li>
+        </ol>
+      </div>
+      <div class="fit-card">
+        <span class="fit-card-label">DESIGN SPEC / 设计规格</span>
+        <h3>反光防丢猫项圈</h3>
+        <table class="spec-table">
+          <tbody>
+            <tr><th>适用对象</th><td>猫</td></tr>
+            <tr><th>适用颈围</th><td>20–30 cm（设计范围）</td></tr>
+            <tr><th>织带宽度</th><td>1.5 cm</td></tr>
+            <tr><th>项圈结构</th><td>反光织带、调节扣、异常受力释放扣</td></tr>
+            <tr><th>定位器仓</th><td>可拆式 AirTag 固定仓</td></tr>
+            <tr><th>身份标识</th><td>名字或联系电话书写区</td></tr>
+            <tr><th>可选颜色</th><td>深松绿、陶土橙、雾灰、暖沙</td></tr>
+            <tr><th>包装内含</th><td>项圈 × 1；AirTag 不包含</td></tr>
+          </tbody>
+        </table>
+        <p class="spec-note">当前为概念设计规格。尺寸、重量、材料和所有性能数据，以最终打样与测试记录为准。</p>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq" data-decision="faq">
+      <div class="section-heading compact">
+        <span class="section-kicker">购买前常见问题</span>
+        <h2>关于 AirTag、佩戴和耐用，先说清楚</h2>
+      </div>
+      <div class="faq-details">
+        <details open>
+          <summary>AirTag 包含在项圈里吗？</summary>
+          <p>不包含。项圈只提供可拆固定仓，AirTag 由用户自行购买。页面和包装都会再次说明，避免收到后误以为缺少配件。</p>
+        </details>
+        <details>
+          <summary>它可以实时看到猫在哪里吗？</summary>
+          <p>不能把它理解成实时 GPS。AirTag 通过蓝牙与附近苹果设备协助寻找，适合作为走失后的找回线索之一，不适合独自用于远距离实时追踪。</p>
+        </details>
+        <details>
+          <summary>安全释放扣会自己打开吗？</summary>
+          <p>正常佩戴时应当保持锁止，只有遇到异常拉力时才释放。具体触发范围需要实物测试；如果样品在日常活动时容易松脱，就不能进入上架阶段。</p>
+        </details>
+        <details>
+          <summary>能戴着洗澡或游泳吗？</summary>
+          <p>目前没有做防水等级测试，不建议戴着游泳或长时间浸泡。后期是否具备防泼水能力，会以实物测试结果为准。</p>
+        </details>
+        <details>
+          <summary>反光条真的有用吗？</summary>
+          <p>反光织带用于提高灯光照射时的可见度，不等于主动发光。最终亮度和可识别距离需要在低照度条件下用实物对比记录。</p>
+        </details>
+        <details>
+          <summary>耐用性现在有最终数据吗？</summary>
+          <p>还没有。页面已经预留拉力、扣具循环、固定仓稳固和反光测试的位置；只有完成打样和测试，才会补入具体结果。</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div>
+        <span class="section-kicker">PawRoute</span>
+        <h2>先让结构可靠，<br>再让价格有意义。</h2>
+        <p>这是一款为日常佩戴、夜间识别和意外松脱设计的概念猫项圈。页面没有用未经测试的数字把不确定包装成确定。</p>
+      </div>
+      <div class="closing-actions">
+        <button class="primary-button light" type="button" data-scroll-top>回到商品顶部</button>
+        <button class="outline-button" type="button" data-demo-action>加入购物袋</button>
       </div>
     </section>
 
     <footer class="prototype-footer">
-      这是项目营销方案的概念页面样机，用于比较信息结构与文案表达，不是 Amazon 正式商品页。
+      <strong>样机说明</strong>
+      <p>本页面是课程项目的商品详情页概念样机，品牌、产品、价格与设计规格均用于呈现营销方案，不构成真实销售。固定仓稳固性、扣具循环、反光强弱、释放触发和耐久性尚未通过实物测试。</p>
     </footer>
   </main>
+
+  <div class="demo-toast" role="status" aria-live="polite" data-toast></div>
+  <script src="marketing.js"></script>
 </body>
 </html>

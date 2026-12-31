@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" role="img" aria-labelledby="title desc">
+  <title id="title">安全释放扣与反光细节</title>
+  <desc id="desc">深绿色项圈的安全释放扣、反光织带和身份标识位置特写。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e7ede9"/>
+      <stop offset=".58" stop-color="#d5dcd6"/>
+      <stop offset="1" stop-color="#bcc8c1"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d8b7e"/>
+      <stop offset=".45" stop-color="#1a6258"/>
+      <stop offset="1" stop-color="#0d3834"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".42" stop-color="#d1dbdd"/>
+      <stop offset="1" stop-color="#839397"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bfc9cb"/>
+      <stop offset=".55" stop-color="#87979b"/>
+      <stop offset="1" stop-color="#55676b"/>
+    </linearGradient>
+    <pattern id="weave" width="15" height="15" patternUnits="userSpaceOnUse">
+      <path d="M0 7.5h15M7.5 0v15" stroke="#fff" stroke-width=".65" opacity=".2"/>
+    </pattern>
+    <filter id="shadow" x="-40%" y="-50%" width="180%" height="220%">
+      <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#35413c" flood-opacity=".3"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" seed="9"/>
+      <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .07 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <clipPath id="round"><rect width="900" height="760" rx="34"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="900" height="760" fill="url(#bg)"/>
+    <circle cx="760" cy="76" r="255" fill="#fff" opacity=".22"/>
+    <path d="M0 640c207-82 389-67 555 14 142 70 260 74 345 14v92H0z" fill="#51625c" opacity=".11"/>
+
+    <g transform="translate(450 350) rotate(8) translate(-450 -350)" filter="url(#shadow)">
+      <path d="M-150 322H1016" stroke="url(#band)" stroke-width="224"/>
+      <path d="M-150 322H1016" stroke="url(#weave)" stroke-width="224"/>
+      <path d="M-150 260H1016" stroke="#c5dad5" stroke-width="25" stroke-dasharray="76 38"/>
+      <path d="M-150 226H1016" stroke="#f0f7f5" stroke-width="5" stroke-dasharray="36 82"/>
+    </g>
+
+    <g transform="translate(286 203)" filter="url(#shadow)">
+      <rect width="328" height="278" rx="58" fill="url(#metal)" stroke="#5d7074" stroke-width="10"/>
+      <rect x="37" y="33" width="254" height="212" rx="43" fill="#d7e0e1" stroke="#788b8f" stroke-width="8"/>
+      <rect x="72" y="65" width="184" height="148" rx="33" fill="#adb9bc" stroke="#65797d" stroke-width="7"/>
+      <circle cx="303" cy="139" r="76" fill="#f7fafa" stroke="#5e7175" stroke-width="11"/>
+      <circle cx="303" cy="139" r="48" fill="#c2cdcf" stroke="#74868a" stroke-width="7"/>
+      <path d="M252 140h103" stroke="#d96844" stroke-width="10" stroke-linecap="round"/>
+      <path d="M36 65h18m-18 148h18M70 25v28m0 197v-25" stroke="#607377" stroke-width="7" stroke-linecap="round"/>
+    </g>
+
+    <g transform="translate(548 486)" filter="url(#shadow)">
+      <rect width="280" height="97" rx="29" fill="#f5f2e7" stroke="#83908b" stroke-width="8"/>
+      <rect x="24" y="22" width="232" height="53" rx="18" fill="#ebe6d8" stroke="#a9afaa" stroke-width="4"/>
+      <text x="140" y="46" text-anchor="middle" font-family="Arial" font-size="18" font-weight="700" fill="#65736e">NAME / PHONE</text>
+      <path d="M42 59h196" stroke="#93a09a" stroke-width="3" stroke-dasharray="7 8"/>
+    </g>
+
+    <g transform="translate(76 586)">
+      <rect width="497" height="99" rx="27" fill="#103d39" opacity=".94"/>
+      <circle cx="48" cy="49.5" r="22" fill="#d6744d"/>
+      <path d="M38 50l8 8 14-18" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="86" y="43" font-family="Microsoft YaHei, Arial" font-size="23" font-weight="700" fill="#fff">夜间反光 · 异常受力释放</text>
+      <text x="86" y="71" font-family="Microsoft YaHei, Arial" font-size="16" fill="#c8d9d4">反光区域与释放结构均需打样验证</text>
+    </g>
+
+    <rect width="900" height="760" filter="url(#grain)" opacity=".25"/>
+  </g>
+</svg>

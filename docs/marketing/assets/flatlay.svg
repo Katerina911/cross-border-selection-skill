@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" role="img" aria-labelledby="title desc">
+  <title id="title">猫项圈平铺概念图</title>
+  <desc id="desc">深绿色猫项圈平铺在亚麻布上，可见反光织带、AirTag 固定仓、安全释放扣与身份标识。</desc>
+  <defs>
+    <linearGradient id="linen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4eee3"/>
+      <stop offset=".52" stop-color="#e7dccb"/>
+      <stop offset="1" stop-color="#d5cab9"/>
+    </linearGradient>
+    <linearGradient id="band" x1=".2" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#3e8b7e"/>
+      <stop offset=".48" stop-color="#1b6258"/>
+      <stop offset="1" stop-color="#103f3a"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#dfe7e5"/>
+      <stop offset="1" stop-color="#a7b7b4"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fbfb"/>
+      <stop offset=".5" stop-color="#c9d4d5"/>
+      <stop offset="1" stop-color="#879699"/>
+    </linearGradient>
+    <pattern id="weave" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 7h14M7 0v14" stroke="#fff" stroke-width=".6" opacity=".22"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="25" stdDeviation="18" flood-color="#5a5145" flood-opacity=".24"/>
+    </filter>
+    <filter id="smallShadow" x="-50%" y="-50%" width="200%" height="220%">
+      <feDropShadow dx="0" dy="9" stdDeviation="7" flood-color="#423b32" flood-opacity=".24"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".52" numOctaves="3" seed="14"/>
+      <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .09 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <clipPath id="round">
+      <rect width="900" height="760" rx="34"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="900" height="760" fill="url(#linen)"/>
+    <path d="M0 84C198 156 263 105 448 45s326-18 452 53v-98H0z" fill="#fff" opacity=".20"/>
+    <path d="M0 647c182-55 328-3 479 42 138 42 289 17 421-34v105H0z" fill="#8e725d" opacity=".12"/>
+
+    <g opacity=".32" fill="#a8957e">
+      <path d="M67 70h780v1H67z"/><path d="M35 103h844v1H35z"/>
+      <path d="M86 676h732v1H86z"/><path d="M61 709h770v1H61z"/>
+    </g>
+    <g opacity=".36" stroke="#b6a792" stroke-width="1.2">
+      <path d="M122 0v760M222 0v760M322 0v760M422 0v760M522 0v760M622 0v760M722 0v760M822 0v760"/>
+      <path d="M0 126h900M0 226h900M0 326h900M0 426h900M0 526h900M0 626h900M0 726h900"/>
+    </g>
+
+    <g transform="translate(450 365) rotate(-8) translate(-450 -365)" filter="url(#shadow)">
+      <path d="M142 261C221 124 394 84 562 131c154 43 252 155 218 286-35 135-202 220-377 192-147-23-253-120-276-226-9-43 0-84 15-122z"
+            fill="none" stroke="url(#band)" stroke-width="88" stroke-linecap="round"/>
+      <path d="M142 261C221 124 394 84 562 131c154 43 252 155 218 286-35 135-202 220-377 192-147-23-253-120-276-226-9-43 0-84 15-122z"
+            fill="none" stroke="url(#weave)" stroke-width="88" stroke-linecap="round"/>
+      <path d="M160 266C234 144 394 108 545 150c143 39 233 143 204 259-32 122-187 199-348 174-133-20-229-106-250-201-9-39 0-77 9-116z"
+            fill="none" stroke="#d3e4df" stroke-width="15" stroke-dasharray="43 26" opacity=".9"/>
+      <path d="M157 259C228 129 397 93 554 137c150 42 243 149 211 276-35 131-197 212-365 186-143-22-247-115-270-217-8-40 0-84 27-123z"
+            fill="none" stroke="#eef6f4" stroke-width="3" stroke-dasharray="25 44" opacity=".82"/>
+    </g>
+
+    <g transform="translate(382 449) rotate(-8)" filter="url(#smallShadow)">
+      <rect x="-18" y="-16" width="174" height="139" rx="30" fill="#0e3632"/>
+      <rect width="138" height="107" rx="29" fill="#f9fbfa" stroke="#8fa29e" stroke-width="5"/>
+      <rect x="17" y="16" width="104" height="75" rx="21" fill="url(#case)" stroke="#8b9e9a" stroke-width="3"/>
+      <circle cx="69" cy="53.5" r="26" fill="#fff" stroke="#b7c4c1" stroke-width="3"/>
+      <circle cx="69" cy="53.5" r="7" fill="#b5c1bf"/>
+      <path d="M137 34h7v39h-7z" fill="#77918d"/>
+    </g>
+
+    <g transform="translate(656 291) rotate(34)" filter="url(#smallShadow)">
+      <rect width="108" height="57" rx="18" fill="url(#steel)" stroke="#687a7e" stroke-width="4"/>
+      <rect x="15" y="13" width="77" height="31" rx="11" fill="#b9c5c7" stroke="#718287" stroke-width="3"/>
+      <circle cx="94" cy="28.5" r="24" fill="#f4f8f8" stroke="#6e8084" stroke-width="4"/>
+      <path d="M82 29h24" stroke="#dc6945" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <g transform="translate(288 277) rotate(-31)" filter="url(#smallShadow)">
+      <rect width="108" height="55" rx="16" fill="#f5f3e8" stroke="#87948f" stroke-width="4"/>
+      <rect x="11" y="10" width="86" height="35" rx="11" fill="#ece8da" stroke="#a7aea9" stroke-width="2"/>
+      <path d="M22 21h62M22 29h49" stroke="#65736f" stroke-width="3.3" stroke-linecap="round"/>
+    </g>
+
+    <g transform="translate(704 533) rotate(15)" opacity=".9">
+      <circle r="24" fill="#e3d4bd" stroke="#a48e72" stroke-width="3"/>
+      <path d="M-8 2c4-12 12-12 16 0M3 2c4-12 12-12 16 0" fill="none" stroke="#6f665b" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="0" cy="1" r="2" fill="#6f665b"/><circle cx="11" cy="1" r="2" fill="#6f665b"/>
+    </g>
+
+    <rect width="900" height="760" filter="url(#grain)" opacity=".3"/>
+  </g>
+</svg>

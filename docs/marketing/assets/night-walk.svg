@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">夜间佩戴场景</title>
+  <desc id="desc">夜晚的小区小路上，猫的背影佩戴带反光条的项圈，帮助低光环境中的识别。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#102c31"/>
+      <stop offset=".55" stop-color="#234c4e"/>
+      <stop offset="1" stop-color="#3f625d"/>
+    </linearGradient>
+    <radialGradient id="lamp">
+      <stop offset="0" stop-color="#fff6ce" stop-opacity=".95"/>
+      <stop offset=".32" stop-color="#ffd989" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#f7d28b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#49645f"/>
+      <stop offset="1" stop-color="#152e2e"/>
+    </linearGradient>
+    <linearGradient id="cat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#49433f"/>
+      <stop offset=".5" stop-color="#292c2b"/>
+      <stop offset="1" stop-color="#141b1b"/>
+    </linearGradient>
+    <linearGradient id="strip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#eef8f6" stop-opacity=".1"/>
+      <stop offset=".45" stop-color="#f2fffb"/>
+      <stop offset=".6" stop-color="#d2fff4"/>
+      <stop offset="1" stop-color="#e5f7f3" stop-opacity=".16"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="17"/></filter>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="13" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="2" seed="17"/>
+      <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .09 0"/>
+      <feBlend in="SourceGraphic" mode="multiply"/>
+    </filter>
+    <clipPath id="round"><rect width="1200" height="720" rx="28"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="720" fill="url(#sky)"/>
+    <circle cx="955" cy="140" r="280" fill="url(#lamp)"/>
+    <circle cx="955" cy="125" r="24" fill="#fff3c9"/>
+    <path d="M955 149v157" stroke="#182f30" stroke-width="12"/>
+    <path d="M897 304h116" stroke="#152b2d" stroke-width="15" stroke-linecap="round"/>
+
+    <g opacity=".44" filter="url(#blur)">
+      <ellipse cx="132" cy="359" rx="160" ry="260" fill="#0f2929"/>
+      <ellipse cx="1113" cy="332" rx="205" ry="305" fill="#102829"/>
+      <ellipse cx="308" cy="314" rx="145" ry="235" fill="#173635"/>
+      <ellipse cx="784" cy="326" rx="128" ry="218" fill="#173736"/>
+    </g>
+    <g fill="#122d2d" opacity=".9">
+      <path d="M0 394c133-113 257-124 381-58 112 60 224 58 338-6 132-75 274-55 481 62v328H0z"/>
+      <path d="M0 432c155-106 287-95 396-25 109 71 217 68 325-10 135-97 295-79 479 58v265H0z"/>
+      <path d="M0 522c166-95 337-65 455 6 131 79 286 59 408-19 110-71 220-59 337 9v202H0z"/>
+    </g>
+
+    <path d="M0 554c206-95 391-75 566-8 183 70 378 47 634-37v211H0z" fill="url(#ground)"/>
+    <path d="M504 720c51-69 112-122 182-163 78-45 143-65 194-61 64 5 136 34 215 88l67 136z" fill="#7a8178" opacity=".25"/>
+    <path d="M648 720c30-72 82-126 156-160 63-29 119-34 168-17 49 17 91 49 126 96l36 81z" fill="#a0a79d" opacity=".18"/>
+
+    <ellipse cx="610" cy="631" rx="245" ry="49" fill="#0c2021" opacity=".55" filter="url(#blur)"/>
+    <g transform="translate(508 259)">
+      <path d="M91 12c-54 10-96 41-116 91-21 53-16 109 18 158 21 30 57 48 99 52 23 2 44-7 62-26 28-30 38-72 26-119-17-67-35-113-89-156z"
+            fill="url(#cat)"/>
+      <path d="M29 34C4 15-9 3-13-14 11-12 38 2 60 26z" fill="#29302e"/>
+      <path d="M139 28c25-22 45-35 58-39-4 26-17 50-39 72z" fill="#29302e"/>
+      <path d="M54 58c16-9 35-6 46 8-14 7-31 8-46-8z" fill="#0f1717"/>
+      <path d="M128 63c16-8 32-4 41 8-13 7-27 7-41-8z" fill="#0f1717"/>
+      <circle cx="78" cy="63" r="5" fill="#b8d577"/><circle cx="148" cy="68" r="5" fill="#b8d577"/>
+      <path d="M111 97c8-5 18-5 26 0-4 9-10 13-14 13-5 0-9-4-12-13z" fill="#9f7168"/>
+      <path d="M124 108c-8 13-20 18-35 14m35-14c8 13 19 17 34 13" fill="none" stroke="#64645e" stroke-width="4" stroke-linecap="round"/>
+
+      <path d="M47 146c53 25 106 25 157-1l6 29c-51 24-107 24-164 2z" fill="#143f3b"/>
+      <path d="M49 151c52 22 104 22 154-1" fill="none" stroke="url(#strip)" stroke-width="16"
+            stroke-dasharray="31 14" filter="url(#glow)"/>
+      <rect x="101" y="144" width="55" height="45" rx="13" fill="#e6efec" stroke="#81938f" stroke-width="3"/>
+      <circle cx="128.5" cy="166.5" r="12" fill="#fff" stroke="#a6b4b1" stroke-width="2"/>
+      <circle cx="128.5" cy="166.5" r="3.5" fill="#a6b4b1"/>
+
+      <path d="M180 202c72 7 132 38 186 94l-51 48c-41-46-87-72-144-79z" fill="url(#cat)"/>
+      <path d="M233 251c63 17 105 47 142 88" fill="none" stroke="#303b39" stroke-width="15" stroke-linecap="round" opacity=".72"/>
+    </g>
+
+    <g transform="translate(90 575)">
+      <rect width="404" height="94" rx="26" fill="#102d2c" opacity=".84"/>
+      <circle cx="47" cy="47" r="20" fill="#db7950"/>
+      <path d="M38 47l7 7 13-16" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="82" y="42" font-family="Microsoft YaHei, Arial" font-size="22" font-weight="700" fill="#fff">夜里，多一处可见</text>
+      <text x="82" y="69" font-family="Microsoft YaHei, Arial" font-size="15" fill="#c3d3cf">示意效果，实际反光强度需打样测试</text>
+    </g>
+
+    <rect width="1200" height="720" filter="url(#grain)" opacity=".25"/>
+  </g>
+</svg>
