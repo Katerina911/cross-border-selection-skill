@@ -78,10 +78,15 @@ AI 辅助生成 3 个中文标题、5 条五点描述、4 个增强详情页模�
 | 原始答辩 PPT | [presentation/项目二_答辩PPT_原始版.pptx](presentation/项目二_答辩PPT_原始版.pptx) |
 | 选品方法摘要 | [reports/01_数据挖掘与选品摘要.md](reports/01_数据挖掘与选品摘要.md) |
 | 营销尽调 | [reports/02_营销尽调摘要.md](reports/02_营销尽调摘要.md) |
+| 营销尽调完整报告与来源台账 | [reports/营销尽调报告_v2_完整版.pdf](reports/营销尽调报告_v2_完整版.pdf) |
 | 新营销方案与 AI 使用 | [reports/03_新营销策略与AI使用.md](reports/03_新营销策略与AI使用.md) |
 | 验证设计 | [reports/04_策略有效性验证设计.md](reports/04_策略有效性验证设计.md) |
+| 专家盲评实施包 | [reports/专家盲评实施包.md](reports/专家盲评实施包.md) |
 | 页面样机与审计 | [reports/05_页面样机与内容审计结果.md](reports/05_页面样机与内容审计结果.md) |
 | AI 内容与校验 | [reports/06_AI辅助内容与校验结果.md](reports/06_AI辅助内容与校验结果.md) |
+| 数据来源与授权说明 | [reports/07_数据来源与授权说明.md](reports/07_数据来源与授权说明.md) |
+| 项目过程时间线 | [reports/08_项目过程时间线.md](reports/08_项目过程时间线.md) |
+| 素材与知识产权说明 | [reports/09_素材与知识产权说明.md](reports/09_素材与知识产权说明.md) |
 | 方法说明 | [docs/方法说明-七层漏斗.md](docs/方法说明-七层漏斗.md) |
 | 人工步骤检查单 | [docs/SOP-人工步骤检查单.md](docs/SOP-人工步骤检查单.md) |
 | AI 参与说明 | [reports/AI使用说明.md](reports/AI使用说明.md) |
