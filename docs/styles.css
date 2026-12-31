@@ -751,6 +751,62 @@ tbody tr.winner td {
   gap: 14px;
 }
 
+.sample-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.sample-card {
+  display: flex;
+  min-height: 205px;
+  flex-direction: column;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  transition: transform 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.sample-card:hover {
+  transform: translateY(-2px);
+  border-color: #8caabe;
+  box-shadow: var(--shadow);
+}
+
+.sample-card.primary-sample {
+  border-color: #8ec5b5;
+  background: linear-gradient(145deg, #f7fcfa, #edf8f4);
+}
+
+.sample-card > span {
+  color: var(--orange);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+}
+
+.sample-card strong {
+  margin-top: 16px;
+  color: var(--navy-950);
+  font-size: 24px;
+}
+
+.sample-card p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.sample-card em {
+  margin-top: auto;
+  color: var(--teal);
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 850;
+}
+
 .about-card {
   padding: 22px;
   border: 1px solid var(--line);
@@ -945,6 +1001,10 @@ tbody tr.winner td {
   }
 
   .result-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .sample-grid {
     grid-template-columns: 1fr;
   }
 }

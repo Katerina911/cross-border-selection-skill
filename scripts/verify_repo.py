@@ -3,6 +3,7 @@
 """检查主案例、第二案例和关键交付文件是否能复现。"""
 
 import csv
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -63,9 +64,18 @@ def verify_files():
         "docs/downloads/项目源代码与数据.zip",
         "docs/downloads/项目展示页离线包.zip",
         "docs/downloads/选品数据模板.csv",
+        "docs/downloads/页面内容审计结果.json",
+        "docs/downloads/AI内容校验结果.json",
+        "docs/downloads/页面样机与规则审计.pdf",
+        "docs/marketing/index.html",
+        "docs/marketing/listing-a.html",
+        "docs/marketing/listing-b.html",
+        "data/content_bundle.json",
         "assets/showcase-pet.png",
         "assets/showcase-second-case.png",
         "docs/index.html",
+        "reports/05_页面样机与内容审计结果.md",
+        "reports/06_AI辅助内容与校验结果.md",
         "docs/Prompt记录.md",
         "reports/AI使用说明.md",
     ]
@@ -75,9 +85,21 @@ def verify_files():
     print("主要交付文件齐全")
 
 
+def verify_marketing_outputs():
+    page_path = ROOT / "docs" / "downloads" / "页面内容审计结果.json"
+    ai_path = ROOT / "docs" / "downloads" / "AI内容校验结果.json"
+    page = json.loads(page_path.read_text(encoding="utf-8"))["results"]
+    ai = json.loads(ai_path.read_text(encoding="utf-8"))["audit"]
+    assert page["方案 A：耐用与防丢"]["total_score"] == 100.0
+    assert page["方案 B：普通低价"]["total_score"] == 32.0
+    assert ai["passed"] == ai["total"] == 9
+    print("营销页面与 AI 内容校验通过")
+
+
 if __name__ == "__main__":
     verify_pet()
     verify_extra("home_consumables_us", "disposable face towels", 3.85, "家居消耗品案例")
     verify_extra("pet_hygiene_us", "Pet wipes", 3.90, "宠物清洁与如厕案例")
     verify_extra("pet_care_us", "Dog slow feeder", 4.10, "宠物洗护与慢食案例")
     verify_files()
+    verify_marketing_outputs()

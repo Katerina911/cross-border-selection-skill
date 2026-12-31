@@ -1,0 +1,79 @@
+{
+  "status": "AI辅助初稿，尚未用于正式上架",
+  "product": "猫项圈页面样机",
+  "title_candidates": [
+    "Reflective Cat Collar with Detachable AirTag Holder and Safety Release Buckle",
+    "Adjustable Cat Collar with Reflective Strip and AirTag Slot",
+    "Daily-Wear Cat Collar with ID Contact Space and Safety Release Buckle"
+  ],
+  "bullets": [
+    {
+      "headline": "AIR-TAG READY HOLDER",
+      "copy": "Designed with a detachable holder slot for a user-supplied Apple AirTag. AirTag is not included.",
+      "evidence_source": "项目营销方案中的防丢场景；AirTag 由用户自行购买"
+    },
+    {
+      "headline": "SAFETY RELEASE BUCKLE",
+      "copy": "Designed to release when the collar is caught under abnormal tension. Trigger conditions require physical sample testing.",
+      "evidence_source": "猫项圈安全扣结构方案；具体触发条件待实物测试"
+    },
+    {
+      "headline": "LOW-LIGHT VISIBILITY",
+      "copy": "Includes a reflective strip intended for low-light visibility. Actual reflective performance requires sample verification.",
+      "evidence_source": "猫项圈日常佩戴安全场景；反光效果待实物测试"
+    },
+    {
+      "headline": "IDENTITY CONTACT SPACE",
+      "copy": "Leaves space for a name or contact detail to help identify a lost cat.",
+      "evidence_source": "市场中刻字身份找回需求"
+    },
+    {
+      "headline": "DAILY-WEAR STRUCTURE",
+      "copy": "The design focuses on webbing and buckle durability. Pull and cycle test results will be added only after physical testing.",
+      "evidence_source": "评论中的耐用性共同痛点；拉力与循环测试待实物执行"
+    }
+  ],
+  "aplus_modules": [
+    {
+      "module": "耐用结构",
+      "purpose": "展示织带、连接处和扣具结构，并保留实物测试位置",
+      "status": "样机模块，实测数据待补"
+    },
+    {
+      "module": "AirTag 使用场景",
+      "purpose": "说明固定槽如何放置用户自购 AirTag，并说明它不是实时 GPS",
+      "status": "文案与图片脚本已生成"
+    },
+    {
+      "module": "身份找回",
+      "purpose": "展示名字或联系电话位置在走失找回中的作用",
+      "status": "样机模块"
+    },
+    {
+      "module": "佩戴安全",
+      "purpose": "说明安全释放扣和日常佩戴注意事项",
+      "status": "需实物确认触发条件"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the collar include an AirTag?",
+      "answer": "No. The holder is designed for a user-supplied AirTag."
+    },
+    {
+      "question": "Is this a real-time GPS tracker?",
+      "answer": "No. AirTag uses Bluetooth and nearby Apple devices to help locate items."
+    },
+    {
+      "question": "How is durability proven?",
+      "answer": "Concrete test values will be published only after reproducible physical sample testing."
+    }
+  ],
+  "pending_physical_tests": [
+    "织带拉力测试",
+    "扣具循环测试",
+    "安全释放扣触发测试",
+    "反光效果测试",
+    "AirTag 固定槽稳固性测试"
+  ]
+}

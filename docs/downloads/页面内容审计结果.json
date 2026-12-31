@@ -1,0 +1,63 @@
+{
+  "method": "规则化内容审计，不是消费者 A/B 测试",
+  "weights": {
+    "痛点覆盖": 25,
+    "证据密度": 30,
+    "决策帮助": 25,
+    "合规与真实性": 20
+  },
+  "results": {
+    "方案 A：耐用与防丢": {
+      "file": "docs/marketing/listing-a.html",
+      "pain_groups": [
+        "anti-loss",
+        "durability"
+      ],
+      "pain_score": 25.0,
+      "proof_types": [
+        "airtag_slot",
+        "buckle",
+        "identity",
+        "reflective",
+        "test_method",
+        "webbing"
+      ],
+      "evidence_units": 6,
+      "evidence_score": 30.0,
+      "decision_elements": [
+        "comparison",
+        "cta",
+        "faq",
+        "proof-grid",
+        "scenario"
+      ],
+      "decision_score": 25.0,
+      "banned_hits": [],
+      "unsupported_claims": 0,
+      "prototype_disclosure": true,
+      "compliance_score": 20,
+      "total_score": 100.0,
+      "text_chars": 1170
+    },
+    "方案 B：普通低价": {
+      "file": "docs/marketing/listing-b.html",
+      "pain_groups": [
+        "durability"
+      ],
+      "pain_score": 12.5,
+      "proof_types": [],
+      "evidence_units": 0.5,
+      "evidence_score": 2.5,
+      "decision_elements": [
+        "cta"
+      ],
+      "decision_score": 5.0,
+      "banned_hits": [],
+      "unsupported_claims": 1,
+      "prototype_disclosure": true,
+      "compliance_score": 12,
+      "total_score": 32.0,
+      "text_chars": 309
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "content_source": "data/content_bundle.json",
+  "content_status": "AI辅助初稿，尚未用于正式上架",
+  "audit": {
+    "status": "通过",
+    "passed": 9,
+    "total": 9,
+    "checks": {
+      "标题数量不少于3": true,
+      "五点描述不少于5": true,
+      "每条五点有证据来源": true,
+      "包含常见问题": true,
+      "没有禁用词": true,
+      "没有未测试的具体性能数字": true,
+      "没有把 AirTag 写成实时 GPS": true,
+      "明确 AirTag 不包含": true,
+      "实测结果待补": true
+    },
+    "banned_hits": [],
+    "numeric_tokens": [],
+    "text_chars": 1162
+  }
+}

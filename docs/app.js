@@ -524,6 +524,6 @@
     });
   });
   const requestedView = new URLSearchParams(window.location.search).get("view");
-  if (requestedView === "about" || requestedView === "files") setView(requestedView);
+  if (["about", "pages", "files"].includes(requestedView)) setView(requestedView);
 
 })();
